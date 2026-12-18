@@ -31,7 +31,7 @@
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
     --bg: var(--beek-dark);
     --bg-subtle: #1E1D24;
     --surface: #222129;
@@ -52,6 +52,33 @@
     --shadow-icon: 0 14px 36px rgba(91, 61, 245, 0.34), 0 4px 12px rgba(0, 0, 0, 0.38);
     --focus-ring: #9B8AFF;
   }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: var(--beek-dark);
+  --bg-subtle: #1E1D24;
+  --surface: #222129;
+  --surface-hover: #2A2934;
+  --text: #F5F5F7;
+  --text-muted: #A4A3B0;
+  --border: #2C2B36;
+  --border-strong: #414052;
+  --accent: var(--beek-primary);
+  --accent-fg: var(--beek-white);
+  --accent-hover: #6E54F7;
+  --accent-soft: rgba(91, 61, 245, 0.18);
+  --link-accent: #B8ADFF;
+  --header-bg: rgba(22, 21, 25, 0.9);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.28);
+  --shadow-card: 0 6px 20px rgba(0, 0, 0, 0.22);
+  --shadow-menu: 0 14px 36px rgba(0, 0, 0, 0.48), 0 2px 10px rgba(0, 0, 0, 0.3);
+  --shadow-icon: 0 14px 36px rgba(91, 61, 245, 0.34), 0 4px 12px rgba(0, 0, 0, 0.38);
+  --focus-ring: #9B8AFF;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
 }
 
 *,
@@ -167,6 +194,65 @@ header {
   display: block;
   height: 26px;
   width: auto;
+}
+
+.brand-logo-dark,
+.theme-icon-sun {
+  display: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .brand-logo-light,
+  :root:not([data-theme="light"]) .theme-icon-moon {
+    display: none;
+  }
+
+  :root:not([data-theme="light"]) .brand-logo-dark,
+  :root:not([data-theme="light"]) .theme-icon-sun {
+    display: block;
+  }
+}
+
+:root[data-theme="dark"] .brand-logo-light,
+:root[data-theme="dark"] .theme-icon-moon {
+  display: none;
+}
+
+:root[data-theme="dark"] .brand-logo-dark,
+:root[data-theme="dark"] .theme-icon-sun {
+  display: block;
+}
+
+.header-actions {
+  order: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+html:not(.js) .theme-toggle {
+  display: none;
+}
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border-radius: 10px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.theme-toggle:hover {
+  background: var(--surface-hover);
+  border-color: var(--border-strong);
+  color: var(--text);
 }
 
 .nav-links {
@@ -700,6 +786,7 @@ footer {
     font-size: 0.94rem;
   }
 
+  .header-actions,
   .lang-menu {
     order: 3;
   }
