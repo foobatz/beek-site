@@ -43,7 +43,15 @@
   <meta name="twitter:description" content="Datenschutzerklärung für beekaudio.com und die iOS-App beek.">
   <meta name="twitter:image" content="https://beekaudio.com/og-image.png">
 
+  <script>
+    document.documentElement.classList.add("js");
+    try {
+      var t = localStorage.getItem("beek-theme");
+      if (t === "dark" || t === "light") document.documentElement.dataset.theme = t;
+    } catch (e) {}
+  </script>
   <link rel="stylesheet" href="../style.css">
+  <script src="../theme.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Zum Inhalt springen</a>
@@ -51,36 +59,52 @@
   <header>
     <div class="container nav">
       <a class="brand" href="index.html" aria-label="beek — Startseite">
-        <picture>
-          <source srcset="../assets/beek-logo-dark.svg" media="(prefers-color-scheme: dark)">
-          <img class="brand-logo" src="../assets/beek-logo-light.svg" alt="beek" width="100" height="32">
-        </picture>
+        <img class="brand-logo brand-logo-light" src="../assets/beek-logo-light.svg" alt="beek" width="100" height="32">
+        <img class="brand-logo brand-logo-dark" src="../assets/beek-logo-dark.svg" alt="" width="100" height="32" aria-hidden="true">
       </a>
       <nav class="nav-links" aria-label="Hauptnavigation">
         <a href="index.html">Übersicht</a>
         <a href="support.html">Support</a>
         <a href="privacy.html" class="active" aria-current="page">Datenschutz</a>
       </nav>
-      <details class="lang-menu">
-        <summary class="lang-trigger" aria-label="Sprache: Deutsch">
-          <svg class="lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="10"/>
-            <path d="M2 12h20"/>
-            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" aria-label="Zum dunklen Modus wechseln" title="Zum dunklen Modus wechseln" aria-pressed="false" data-label-dark="Zum dunklen Modus wechseln" data-label-light="Zum hellen Modus wechseln">
+          <svg class="theme-icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
           </svg>
-          <span>DE</span>
-          <svg class="lang-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M6 9l6 6 6-6"/>
+          <svg class="theme-icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2"/>
+            <path d="M12 20v2"/>
+            <path d="m4.93 4.93 1.41 1.41"/>
+            <path d="m17.66 17.66 1.41 1.41"/>
+            <path d="M2 12h2"/>
+            <path d="M20 12h2"/>
+            <path d="m6.34 17.66-1.41 1.41"/>
+            <path d="m19.07 4.93-1.41 1.41"/>
           </svg>
-        </summary>
-        <nav class="lang-dropdown" aria-label="Sprache">
-          <a href="../privacy.html" lang="en" hreflang="en"><span>English</span><span class="lang-code">EN</span></a>
-          <a href="privacy.html" class="active" aria-current="page" lang="de" hreflang="de"><span>Deutsch</span><span class="lang-code">DE</span></a>
-          <a href="../fr/privacy.html" lang="fr" hreflang="fr"><span>Français</span><span class="lang-code">FR</span></a>
-          <a href="../it/privacy.html" lang="it" hreflang="it"><span>Italiano</span><span class="lang-code">IT</span></a>
-          <a href="../es/privacy.html" lang="es" hreflang="es"><span>Español</span><span class="lang-code">ES</span></a>
-        </nav>
-      </details>
+        </button>
+        <details class="lang-menu">
+          <summary class="lang-trigger" aria-label="Sprache: Deutsch">
+            <svg class="lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M2 12h20"/>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+            </svg>
+            <span>DE</span>
+            <svg class="lang-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 9l6 6 6-6"/>
+            </svg>
+          </summary>
+          <nav class="lang-dropdown" aria-label="Sprache">
+            <a href="../privacy.html" lang="en" hreflang="en"><span>English</span><span class="lang-code">EN</span></a>
+            <a href="privacy.html" class="active" aria-current="page" lang="de" hreflang="de"><span>Deutsch</span><span class="lang-code">DE</span></a>
+            <a href="../fr/privacy.html" lang="fr" hreflang="fr"><span>Français</span><span class="lang-code">FR</span></a>
+            <a href="../it/privacy.html" lang="it" hreflang="it"><span>Italiano</span><span class="lang-code">IT</span></a>
+            <a href="../es/privacy.html" lang="es" hreflang="es"><span>Español</span><span class="lang-code">ES</span></a>
+          </nav>
+        </details>
+      </div>
     </div>
   </header>
 
