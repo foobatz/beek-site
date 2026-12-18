@@ -1,14 +1,14 @@
 # beek-site
 
-Statische, zweisprachige Website (EN / DE) von beek: https://beekaudio.com (Cloudflare Pages, jeder Push auf `main` geht live; Änderungen werden zuerst auf den Branch `staging` gepusht).
+Statische, fünfsprachige Website (**EN / DE / FR / IT / ES**) von beek: https://beekaudio.com (Cloudflare Pages, jeder Push auf `main` geht live; Änderungen werden zuerst auf den Branch `staging` gepusht).
 Zusätzlich weiterhin unter https://foobatz.github.io/beek-site/ (GitHub Pages).
 
-| Seite | Englisch | Deutsch |
-|---|---|---|
-| Startseite | `index.html` (`/`) | `de/index.html` (`/de/`) |
-| Support & FAQ | `support.html` (`/support`) | `de/support.html` (`/de/support`) |
-| Privacy / Datenschutz | `privacy.html` (`/privacy`) | `de/privacy.html` (`/de/privacy`) |
-| Imprint / Impressum | `imprint.html` (`/imprint`) | `de/imprint.html` (`/de/imprint`) |
+| Seite | Englisch (Root) | Deutsch (`de/`) | Französisch (`fr/`) | Italienisch (`it/`) | Spanisch (`es/`) |
+|---|---|---|---|---|---|
+| Startseite | `index.html` (`/`) | `de/index.html` (`/de/`) | `fr/index.html` (`/fr/`) | `it/index.html` (`/it/`) | `es/index.html` (`/es/`) |
+| Support & FAQ | `support.html` (`/support`) | `de/support.html` (`/de/support`) | `fr/support.html` (`/fr/support`) | `it/support.html` (`/it/support`) | `es/support.html` (`/es/support`) |
+| Datenschutz | `privacy.html` (`/privacy`) | `de/privacy.html` (`/de/privacy`) | `fr/privacy.html` (`/fr/privacy`) | `it/privacy.html` (`/it/privacy`) | `es/privacy.html` (`/es/privacy`) |
+| Impressum | `imprint.html` (`/imprint`) | `de/imprint.html` (`/de/imprint`) | `fr/imprint.html` (`/fr/imprint`) | `it/imprint.html` (`/it/imprint`) | `es/imprint.html` (`/es/imprint`) |
 
 ## Weiterleitungen & Assets
 
@@ -17,5 +17,6 @@ Zusätzlich weiterhin unter https://foobatz.github.io/beek-site/ (GitHub Pages).
 
 ## Hinweise zur Pflege
 
-- Inhalte und Datenschutzerklärung müssen in beiden Sprachfassungen (EN und DE, Schweizer Rechtschreibung mit `ss`) synchron gehalten werden.
+- Inhalte und Datenschutzerklärung müssen in allen fünf Sprachfassungen (EN, DE, FR, IT, ES) synchron gehalten werden; auf Deutsch gilt durchgängig Schweizer Rechtschreibung (`ss`).
+- Layouts und CSS folgen dem **Mobile-First-Ansatz** (`@media (min-width: ...)`).
 - Links und Asset-Pfade (auch in `site.webmanifest`) immer relativ halten (`support.html`, `../style.css`, `../favicon.svg`), damit die Seite auch unter `/beek-site/` auf GitHub Pages funktioniert. Nur `canonical`, `hreflang` und Open-Graph-URLs bleiben absolut (`https://beekaudio.com/...`).

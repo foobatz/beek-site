@@ -8,6 +8,9 @@
   <link rel="canonical" href="https://beekaudio.com/de/imprint">
   <link rel="alternate" hreflang="en" href="https://beekaudio.com/imprint">
   <link rel="alternate" hreflang="de" href="https://beekaudio.com/de/imprint">
+  <link rel="alternate" hreflang="fr" href="https://beekaudio.com/fr/imprint">
+  <link rel="alternate" hreflang="it" href="https://beekaudio.com/it/imprint">
+  <link rel="alternate" hreflang="es" href="https://beekaudio.com/es/imprint">
   <link rel="alternate" hreflang="x-default" href="https://beekaudio.com/imprint">
 
   <!-- beek Favicons & PWA -->
@@ -25,6 +28,9 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="de_CH">
   <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="fr_CH">
+  <meta property="og:locale:alternate" content="it_CH">
+  <meta property="og:locale:alternate" content="es_ES">
   <meta property="og:url" content="https://beekaudio.com/de/imprint">
   <meta property="og:title" content="Impressum — beek">
   <meta property="og:description" content="Impressum von beekaudio.com.">
@@ -50,17 +56,31 @@
           <img class="brand-logo" src="../assets/beek-logo-light.svg" alt="beek" width="100" height="32">
         </picture>
       </a>
-      <div class="nav-controls">
-        <nav class="nav-links" aria-label="Hauptnavigation">
-          <a href="index.html">Übersicht</a>
-          <a href="support.html">Support</a>
-          <a href="privacy.html">Datenschutz</a>
+      <nav class="nav-links" aria-label="Hauptnavigation">
+        <a href="index.html">Übersicht</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Datenschutz</a>
+      </nav>
+      <details class="lang-menu">
+        <summary class="lang-trigger" aria-label="Sprache: Deutsch">
+          <svg class="lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M2 12h20"/>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+          </svg>
+          <span>DE</span>
+          <svg class="lang-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 9l6 6 6-6"/>
+          </svg>
+        </summary>
+        <nav class="lang-dropdown" aria-label="Sprache">
+          <a href="../imprint.html" lang="en" hreflang="en"><span>English</span><span class="lang-code">EN</span></a>
+          <a href="imprint.html" class="active" aria-current="page" lang="de" hreflang="de"><span>Deutsch</span><span class="lang-code">DE</span></a>
+          <a href="../fr/imprint.html" lang="fr" hreflang="fr"><span>Français</span><span class="lang-code">FR</span></a>
+          <a href="../it/imprint.html" lang="it" hreflang="it"><span>Italiano</span><span class="lang-code">IT</span></a>
+          <a href="../es/imprint.html" lang="es" hreflang="es"><span>Español</span><span class="lang-code">ES</span></a>
         </nav>
-        <nav class="lang-switch" aria-label="Sprache">
-          <a href="../imprint.html" lang="en" hreflang="en">EN</a>
-          <a href="imprint.html" class="active" aria-current="page" lang="de" hreflang="de">DE</a>
-        </nav>
-      </div>
+      </details>
     </div>
   </header>
 
@@ -103,13 +123,21 @@
 
   <footer>
     <div class="container footer-inner">
-      <span>© 2026 beek · Entwickelt in der Schweiz</span>
-      <div class="footer-links">
-        <a href="support.html">Support</a>
-        <a href="privacy.html">Datenschutz</a>
-        <a href="imprint.html">Impressum</a>
-        <a href="../imprint.html" lang="en" hreflang="en">English</a>
+      <div class="footer-row">
+        <span>© 2026 beek · Entwickelt in der Schweiz</span>
+        <div class="footer-links">
+          <a href="support.html">Support</a>
+          <a href="privacy.html">Datenschutz</a>
+          <a href="imprint.html">Impressum</a>
+        </div>
       </div>
+      <nav class="footer-langs" aria-label="Sprache">
+        <a href="../imprint.html" lang="en" hreflang="en">English</a>
+        <a href="imprint.html" class="active" aria-current="page" lang="de" hreflang="de">Deutsch</a>
+        <a href="../fr/imprint.html" lang="fr" hreflang="fr">Français</a>
+        <a href="../it/imprint.html" lang="it" hreflang="it">Italiano</a>
+        <a href="../es/imprint.html" lang="es" hreflang="es">Español</a>
+      </nav>
     </div>
   </footer>
 </body>
