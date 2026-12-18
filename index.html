@@ -1,23 +1,96 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>beek</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>beek — Music Player for Your Own Music on iPhone</title>
+  <meta name="description" content="beek is an iPhone music player for your own music collection: from Google Drive, OneDrive, iCloud Drive, your iPhone or a NAS. Streaming or offline, no subscription, no tracking.">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<h1>beek</h1>
-<p>beek ist eine Musik-App für das iPhone. Sie spielt deine eigene Musik ab: aus Google Drive, OneDrive, iCloud Drive, vom iPhone oder von einem NAS im eigenen Netzwerk.</p>
-<h2>Was die App macht</h2>
-<ul>
-<li>Einlesen gewählter Musikordner aus einer oder mehreren Quellen</li>
-<li>Durchsuchen der Bibliothek nach Ordnern, Titel, Interpret und Album</li>
-<li>Wiedergabe per Stream oder heruntergeladen, auch im Hintergrund</li>
-<li>Lokale Playlists, Import aus anderen Musik-Playern, Sicherung im eigenen Speicher</li>
-</ul>
-<p>Die App ist noch nicht im App Store erhältlich.</p>
-<p><a href="datenschutz/">Datenschutzerklärung</a></p>
-<footer>beek · <a href="https://github.com/foobatz">Kontakt über GitHub</a></footer>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 18V6l14 6-14 6z"/>
+          </svg>
+        </span>
+        <span>beek</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html" class="active">Overview</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="badge">Music player for iPhone</span>
+      <h1>Your own music.<br>From your own cloud.</h1>
+      <p>
+        <strong>beek</strong> plays the music collection you already own: from Google Drive, OneDrive, iCloud Drive, your iPhone or a NAS on your home network.
+        Stream it or keep it offline. No subscription, no ads, no tracking.
+      </p>
+      <div class="actions">
+        <span class="btn btn-primary" aria-disabled="true">Coming soon to the App Store</span>
+        <a class="btn btn-secondary" href="support.html">Support &amp; FAQ</a>
+      </div>
+    </section>
+
+    <section aria-labelledby="features-heading">
+      <h2 id="features-heading" class="section-title">Made for personal collections</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Your sources</h3>
+          <p>Add music folders from Google Drive, OneDrive, iCloud Drive, the Files app or a NAS. Several sources can be used at the same time.</p>
+        </article>
+        <article class="card">
+          <h3>Stream or offline</h3>
+          <p>Play directly from the cloud or download albums and playlists for flights and commutes. MP3, AAC/M4A, ALAC, FLAC and WAV.</p>
+        </article>
+        <article class="card">
+          <h3>Fast search</h3>
+          <p>Browse by folder, artist and album, or find any track instantly, even in libraries with thousands of songs.</p>
+        </article>
+        <article class="card">
+          <h3>Track info &amp; tags</h3>
+          <p>Fill in missing track information and fix tags for one or many tracks at once, right on your iPhone.</p>
+        </article>
+        <article class="card">
+          <h3>Playlist import</h3>
+          <p>Bring your playlists over from other music players, for example as M3U, PLS or XSPF files.</p>
+        </article>
+        <article class="card">
+          <h3>Backup &amp; restore</h3>
+          <p>Back up playlists, sources and settings to a place you choose, in your own storage.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="callout">
+      <h2>Private by design.</h2>
+      <p>
+        There is no beek server. Your music and your library stay on your iPhone and in your own storage.
+        <strong>beek</strong> has no ads, no analytics and no account of its own.
+        Read the <a href="privacy.html">Privacy Policy</a> for details.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 beek · Built in Switzerland</span>
+      <div class="footer-links">
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="de/privacy.html">Datenschutz (DE)</a>
+        <a href="imprint.html">Imprint</a>
+        <a href="de/imprint.html">Impressum (DE)</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
