@@ -5,35 +5,68 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Datenschutzerklärung — beek</title>
   <meta name="description" content="Datenschutzerklärung für beekaudio.com und die iOS-App beek.">
+  <link rel="canonical" href="https://beekaudio.com/de/privacy">
+  <link rel="alternate" hreflang="en" href="https://beekaudio.com/privacy">
+  <link rel="alternate" hreflang="de" href="https://beekaudio.com/de/privacy">
+  <link rel="alternate" hreflang="x-default" href="https://beekaudio.com/privacy">
+
+  <!-- beek Favicons & PWA -->
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+  <link rel="mask-icon" href="../safari-pinned-tab.svg" color="#5B3DF5">
+  <link rel="manifest" href="../site.webmanifest">
+  <meta name="theme-color" content="#5B3DF5">
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:site_name" content="beek">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_CH">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:url" content="https://beekaudio.com/de/privacy">
+  <meta property="og:title" content="Datenschutzerklärung — beek">
+  <meta property="og:description" content="Datenschutzerklärung für beekaudio.com und die iOS-App beek.">
+  <meta property="og:image" content="https://beekaudio.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="beek — Musik-Player für das iPhone">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Datenschutzerklärung — beek">
+  <meta name="twitter:description" content="Datenschutzerklärung für beekaudio.com und die iOS-App beek.">
+  <meta name="twitter:image" content="https://beekaudio.com/og-image.png">
+
   <link rel="stylesheet" href="../style.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
   <header>
     <div class="container nav">
-      <a class="brand" href="../index.html">
-        <span class="brand-mark" aria-hidden="true">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M4 18V6l14 6-14 6z"/>
-          </svg>
-        </span>
-        <span>beek</span>
+      <a class="brand" href="index.html" aria-label="beek — Startseite">
+        <picture>
+          <source srcset="../assets/beek-logo-dark.svg" media="(prefers-color-scheme: dark)">
+          <img class="brand-logo" src="../assets/beek-logo-light.svg" alt="beek" width="100" height="32">
+        </picture>
       </a>
-      <nav class="nav-links" aria-label="Main navigation">
-        <a href="../index.html">Overview</a>
-        <a href="../support.html">Support</a>
-        <a href="../privacy.html" class="active">Privacy</a>
-      </nav>
+      <div class="nav-controls">
+        <nav class="nav-links" aria-label="Hauptnavigation">
+          <a href="index.html">Übersicht</a>
+          <a href="support.html">Support</a>
+          <a href="privacy.html" class="active" aria-current="page">Datenschutz</a>
+        </nav>
+        <nav class="lang-switch" aria-label="Sprache">
+          <a href="../privacy.html" lang="en" hreflang="en">EN</a>
+          <a href="privacy.html" class="active" aria-current="page" lang="de" hreflang="de">DE</a>
+        </nav>
+      </div>
     </div>
   </header>
 
-  <main class="container">
+  <main id="main" class="container">
     <div class="page-header">
       <h1>Datenschutzerklärung</h1>
-      <div class="lang-switch" aria-label="Language">
-        <a href="../privacy.html">EN</a>
-        <span>/</span>
-        <a href="privacy.html" class="active">DE</a>
-      </div>
     </div>
 
     <div class="prose">
@@ -142,13 +175,12 @@
 
   <footer>
     <div class="container footer-inner">
-      <span>© 2026 beek · Built in Switzerland</span>
+      <span>© 2026 beek · Entwickelt in der Schweiz</span>
       <div class="footer-links">
-        <a href="../support.html">Support</a>
-        <a href="../privacy.html">Privacy Policy</a>
-        <a href="../de/privacy.html">Datenschutz (DE)</a>
-        <a href="../imprint.html">Imprint</a>
-        <a href="../de/imprint.html">Impressum (DE)</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Datenschutz</a>
+        <a href="imprint.html">Impressum</a>
+        <a href="../privacy.html" lang="en" hreflang="en">English</a>
       </div>
     </div>
   </footer>
