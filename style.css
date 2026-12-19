@@ -660,6 +660,10 @@ a.btn-primary:hover {
   overflow-wrap: anywhere;
 }
 
+.prose a code {
+  color: inherit;
+}
+
 /* FAQ Accordion */
 .faq {
   display: flex;
