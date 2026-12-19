@@ -637,6 +637,21 @@ a.btn-primary:hover {
   color: var(--text);
 }
 
+.prose code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.86em;
+  padding: 1px 5px;
+  border-radius: 5px;
+  background: var(--bg-subtle);
+  color: var(--text);
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.prose a {
+  overflow-wrap: anywhere;
+}
+
 /* FAQ Accordion */
 .faq {
   display: flex;
