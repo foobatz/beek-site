@@ -1,3 +1,5 @@
-# Cloudflare Pages: alte Adresse der Datenschutzerklärung
+# Cloudflare Pages: alte Adresse der Datenschutzerklärung & deutsche Kurz-URLs
 /datenschutz /de/privacy 301
 /datenschutz/ /de/privacy 301
+/agb /de/terms 301
+/agb/ /de/terms 301

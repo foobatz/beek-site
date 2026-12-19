@@ -114,12 +114,14 @@
     </div>
 
     <div class="prose">
-      <p><strong>Ultimo aggiornamento:</strong> 18 dicembre 2026</p>
+      <p><strong>Ultimo aggiornamento:</strong> 19 dicembre 2026</p>
 
       <h2>In breve</h2>
       <p>
-        beek è un’app musicale per iPhone. Riproduce musica dalle posizioni di archiviazione che scegli tu stesso: Google Drive, Microsoft OneDrive, iCloud Drive o l’app File, file sul tuo iPhone o un NAS nella tua rete locale.
-        Non esiste alcun server di beek: i tuoi dati non vengono trasferiti allo sviluppatore, non vengono venduti e non vengono usati per scopi pubblicitari.
+        beek è un lettore musicale iOS locale per la tua collezione audio personale (MP3, AAC/M4A, ALAC, FLAC e WAV) da Google Drive, Microsoft OneDrive, iCloud Drive o dall’app File, da file sul tuo iPhone o da un NAS nella tua rete locale.
+        La tutela della tua privacy è un principio fondamentale dell’app: beek funziona senza propri server backend, non invia richieste a servizi di metadati, non richiede alcun account utente e non include SDK di analisi, pubblicità o tracciamento di terze parti.
+        Oltre alle tue fonti di archiviazione, beek si connette solo a Radio Browser e alle stazioni radio se utilizzi la funzione radio opzionale, e al riconoscimento vocale di Apple se utilizzi i comandi vocali.
+        I tuoi file musicali su Google Drive e Microsoft OneDrive sono accessibili esclusivamente in sola lettura; l’accesso in scrittura è limitato unicamente a un file di backup opzionale creato dall’app se scegli esplicitamente di salvare un backup nel tuo cloud.
         Questa informativa segue la Legge federale svizzera sulla protezione dei dati (LPD) e, ove applicabile, il Regolamento generale sulla protezione dei dati dell’UE (GDPR).
       </p>
 
@@ -130,90 +132,109 @@
         E-mail: <a href="mailto:support@beekaudio.com">support@beekaudio.com</a>
       </p>
 
-      <h2>2. Questo sito web</h2>
+      <h2>2. Hosting del sito web (beekaudio.com)</h2>
       <p>
-        beekaudio.com è un sito web statico ospitato su <strong>Cloudflare Pages</strong> (Cloudflare, Inc., USA). Quando lo visiti, Cloudflare elabora dati tecnici di connessione (come indirizzo IP, orario, URL richiesto e tipo di browser) per distribuire il sito in modo sicuro e proteggerlo da abusi.
-        Il sito non utilizza cookie, strumenti di analisi né tracker di terze parti.
+        beekaudio.com è un sito statico ospitato su <strong>Cloudflare Pages</strong> (Cloudflare, Inc., USA). Quando lo visiti, Cloudflare tratta i dati tecnici di connessione necessari (come indirizzo IP, data e ora, URL richiesto e tipo di browser) per fornire il sito in modo sicuro e proteggerlo da abusi.
+        Il sito non utilizza cookie di marketing, strumenti di analisi o tracker di terze parti.
       </p>
 
-      <h2>3. Accesso ai dati di Google</h2>
-      <p>Se aggiungi Google Drive come fonte e accedi con Google, l’app utilizza le seguenti autorizzazioni:</p>
-      <ul>
-        <li><strong>Lettura di Google Drive (drive.readonly):</strong> per scansionare la cartella musicale scelta, leggere le informazioni dei brani (titolo, artista, album, durata) dai file e riprodurre la tua musica.</li>
-        <li><strong>File creati dall’app (drive.file):</strong> per salvare una copia di backup (vedi sotto) nel tuo Drive, se lo richiedi.</li>
-        <li><strong>Accesso completo a Drive (drive):</strong> solo se lo attivi esplicitamente, per scrivere le informazioni corrette dei brani nei tuoi file musicali.</li>
-      </ul>
+      <h2>3. Integrazione con Google Drive (opzionale)</h2>
       <p>
-        L’app utilizza questi dati esclusivamente per queste funzioni. Non vende né condivide i dati utente di Google e non li usa per pubblicità né per addestrare modelli di IA o machine learning.
-        L’uso e il trasferimento da parte di beek delle informazioni ricevute dalle API di Google sono conformi alla
+        Puoi collegare facoltativamente il tuo account Google Drive per sfogliare, riprodurre in streaming e scaricare i tuoi file audio per l’ascolto offline sul dispositivo, oppure per salvare un backup opzionale dei dati dell’app.
+      </p>
+      <ul>
+        <li><strong>Lettura di Google Drive (<a href="https://developers.google.com/workspace/drive/api/guides/api-specific-auth"><code>https://www.googleapis.com/auth/drive.readonly</code></a>):</strong> utilizzato esclusivamente per sfogliare le cartelle di Google Drive che scegli, leggere i metadati audio (titolo, artista, album e durata), riprodurre in streaming i file audio e scaricarli per l’ascolto offline sul tuo dispositivo. I tuoi file musicali sono accessibili esclusivamente in sola lettura.</li>
+        <li><strong>File di backup creati dall’app (<a href="https://developers.google.com/workspace/drive/api/guides/api-specific-auth"><code>https://www.googleapis.com/auth/drive.file</code></a>):</strong> utilizzato esclusivamente per salvare e ripristinare un file di backup opzionale creato da beek nel tuo Drive se richiedi esplicitamente un backup. Questa autorizzazione non consente di modificare o eliminare i tuoi file musicali né alcun altro file nel tuo Drive.</li>
+        <li><strong>Profilo dell’account Google (scope di accesso di base):</strong> l’accesso con Google fornisce anche nome, indirizzo e-mail e immagine del profilo; beek mostra esclusivamente il tuo indirizzo e-mail per identificare l’account collegato.</li>
+        <li><strong>Elaborazione solo sul dispositivo:</strong> tutta la comunicazione avviene direttamente tra il tuo dispositivo iOS e le API ufficiali di Google tramite HTTPS. Non gestiamo alcun server intermedio o backend.</li>
+        <li><strong>Archiviazione locale e sicurezza:</strong> i token OAuth di accesso e aggiornamento sono salvati in modo sicuro nel Portachiavi (Keychain) di iOS sul tuo dispositivo. I file audio scaricati e i metadati memorizzati nella cache risiedono esclusivamente nello spazio di archiviazione locale isolato dell’app.</li>
+        <li><strong>Nessuna condivisione con terzi e nessun addestramento IA:</strong> non vendiamo, noleggiamo né trasferiamo mai i dati degli utenti Google — né alcun metadato ricavato dai file di Google Drive — a terze parti, inserzionisti o broker di dati. Non utilizziamo i dati degli utenti Google per sviluppare, migliorare o addestrare modelli generalizzati di IA o machine learning.</li>
+        <li><strong>Conservazione e revoca:</strong> la disconnessione nell’app elimina i token OAuth memorizzati sul dispositivo; l’indice della libreria, le playlist e i file offline scaricati rimangono sul dispositivo per consentirti di accedere nuovamente in seguito. La rimozione di una fonte nell’app elimina i relativi brani dall’indice. La disconnessione non revoca automaticamente le autorizzazioni nel tuo account Google — per revocare l’accesso, visita <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. La disinstallazione dell’app rimuove il database locale e i file, ma le voci del Portachiavi iOS (come i token OAuth) possono persistere dopo l’eliminazione; ti consigliamo di disconnetterti o rimuovere le fonti nell’app prima di disinstallarla.</li>
+      </ul>
+
+      <h3>Google API Services User Data Policy (Limited Use)</h3>
+      <p>
+        L’utilizzo e il trasferimento verso qualsiasi altra app delle informazioni ricevute dalle API di Google da parte di beek rispettano la
         <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, inclusi i requisiti di utilizzo limitato (Limited Use).
       </p>
 
-      <h2>4. Accesso a Microsoft OneDrive</h2>
-      <p>Se aggiungi OneDrive come fonte e accedi con il tuo account Microsoft, l’app utilizza le seguenti autorizzazioni:</p>
+      <h2>4. Integrazione con Microsoft OneDrive (opzionale)</h2>
+      <p>Se aggiungi OneDrive come fonte e accedi con il tuo account Microsoft, l’app utilizza queste autorizzazioni:</p>
       <ul>
-        <li><strong>Lettura dei file (Files.Read):</strong> per scansionare la cartella musicale scelta, leggere le informazioni dei brani e riprodurre la tua musica.</li>
-        <li><strong>Cartella dell’app (Files.ReadWrite.AppFolder):</strong> per salvare un backup nella cartella dedicata all’app sotto «App» nel tuo OneDrive, se lo richiedi. Nessun altro file viene modificato.</li>
-        <li><strong>Lettura del profilo (User.Read):</strong> solo per mostrare il tuo account (indirizzo e-mail) nell’app.</li>
-        <li><strong>Resta connesso (offline_access):</strong> per evitare che tu debba accedere ogni volta.</li>
+        <li><strong>Lettura dei file (<code>Files.Read</code>):</strong> utilizzato esclusivamente per sfogliare le cartelle musicali scelte, leggere le informazioni dei brani, riprodurre in streaming i file audio e scaricarli per l’ascolto offline. I tuoi file musicali sono accessibili esclusivamente in sola lettura.</li>
+        <li><strong>Cartella dell’app (<code>Files.ReadWrite.AppFolder</code>):</strong> utilizzato esclusivamente per salvare e ripristinare un backup opzionale nella cartella dedicata dell’app in «App» nel tuo OneDrive se lo richiedi esplicitamente. Nessun altro file nel tuo OneDrive può essere modificato o eliminato.</li>
+        <li><strong>Lettura del profilo (<code>User.Read</code>):</strong> solo per mostrare il tuo account (indirizzo e-mail) nell’app.</li>
+        <li><strong>Rimani connesso (<code>offline_access</code>):</strong> per non dover accedere ogni volta.</li>
       </ul>
-
-      <h2>5. iCloud, app File e NAS</h2>
       <p>
-        L’app legge cartelle da iCloud Drive, dall’app File o dal tuo iPhone solo quando le selezioni esplicitamente.
-        Per un NAS inserisci tu stesso indirizzo, nome utente e password; la connessione avviene direttamente tra il tuo iPhone e il NAS. A tal fine iOS richiede una sola volta l’accesso alla rete locale.
+        Tutta la comunicazione avviene direttamente tra il tuo dispositivo iOS e le API ufficiali di Microsoft tramite HTTPS, e i token OAuth sono salvati in modo sicuro nel Portachiavi iOS.
+        Puoi disconnetterti o rimuovere OneDrive nell’app e revocare l’accesso in qualsiasi momento su <a href="https://account.live.com/consent/Manage">account.live.com/consent/Manage</a>.
       </p>
 
-      <h2>6. Dati memorizzati sul dispositivo</h2>
+      <h2>5. iCloud Drive, app File e NAS</h2>
+      <p>
+        L’app legge le cartelle da iCloud Drive, dall’app File o dal tuo iPhone solo quando le selezioni esplicitamente.
+        Per un NAS inserisci tu indirizzo, nome utente e password; la connessione avviene direttamente tra il tuo iPhone e il NAS. A questo scopo iOS chiede una volta l’accesso alla rete locale.
+      </p>
+
+      <h2>6. Elaborazione locale e archiviazione sul dispositivo</h2>
+      <p>Tutti i file audio locali e i dati dell’app rimangono esclusivamente sul tuo dispositivo iOS:</p>
       <ul>
-        <li>Un indice dei tuoi file musicali (nomi file, percorsi, informazioni sui brani), playlist, statistiche di riproduzione, testi trovati e impostazioni nel database locale dell’app.</li>
-        <li>File musicali scaricati per la riproduzione senza connessione di rete.</li>
-        <li>Dati di accesso (token Google e Microsoft, password NAS) nel Portachiavi (Keychain) dell’iPhone.</li>
+        <li>Un indice dei tuoi file musicali (nomi dei file, percorsi, informazioni sui brani), playlist, cronologia e statistiche di riproduzione e preferenze, memorizzati nel database locale dell’app.</li>
+        <li>I file musicali che scarichi per la riproduzione offline senza connessione di rete.</li>
+        <li>Le credenziali di accesso (token OAuth di Google e Microsoft, password NAS) salvate nel Portachiavi (Keychain) dell’iPhone.</li>
       </ul>
-      <p>Questi dati non lasciano mai il tuo dispositivo, salvo in caso di backup facoltativo.</p>
+      <p>Non raccogliamo, accediamo né trasmettiamo la tua libreria musicale locale ad alcun server. Questi dati non lasciano il tuo dispositivo, tranne quando esporti un backup opzionale.</p>
 
       <h2>7. Backup</h2>
       <p>
-        Se lo richiedi, l’app salva un backup nella posizione che scegli (Google Drive, OneDrive, NAS o una cartella nell’app File).
-        Contiene le tue playlist, l’elenco delle fonti senza password né credenziali di accesso, i brani esclusi dalla riproduzione casuale e le tue impostazioni. Il backup viene salvato esclusivamente nel tuo spazio di archiviazione.
+        Se lo richiedi, l’app salva un backup nella posizione che scegli: in locale (su un NAS o in una cartella dell’app File, incluso iCloud Drive) o nel tuo spazio cloud (Google Drive o Microsoft OneDrive).
+        Il backup contiene le tue playlist, playlist basate su regole, preferiti, statistiche di riproduzione, informazioni dei brani modificate nell’app, l’elenco delle fonti (nome, fornitore e, per un NAS, indirizzo del server e nome utente) senza password né token, gli elementi esclusi dalla riproduzione casuale, le impostazioni incluso l’equalizzatore, le stazioni radio salvate e i gruppi contrassegnati come «non è un duplicato».
+        Il backup viene archiviato esclusivamente nel tuo spazio di archiviazione.
       </p>
 
-      <h2>8. Servizi online facoltativi</h2>
-      <p>Per alcune funzioni aggiuntive l’app interroga servizi pubblici. Non vengono inviati file, credenziali di accesso né dati personali. Si applica l’informativa sulla privacy di ciascun servizio.</p>
-      <ul>
-        <li><strong>Completamento informazioni brani, ricerca di brani simili:</strong> MusicBrainz, Apple iTunes Search, Deezer e Last.fm. Vengono inviati artista, titolo o album.</li>
-        <li><strong>Testi dei brani:</strong> lrclib.net, solo se il file non contiene già un testo. Vengono inviati artista, titolo, album e durata.</li>
-        <li><strong>Radio Internet</strong> (disattivata per impostazione predefinita): la directory di stazioni radio-browser.info. Vengono inviati i termini di ricerca; durante l’ascolto l’app si connette direttamente alla stazione.</li>
-        <li><strong>Comandi vocali:</strong> se usi il microfono nella ricerca, iOS riconosce la voce sul dispositivo quando possibile, altrimenti tramite il riconoscimento vocale di Apple.</li>
-      </ul>
-
-      <h2>9. Foto</h2>
-      <p>Quando importi una playlist da screenshot, scegli tu stesso le immagini. Il riconoscimento del testo avviene sull’iPhone; le immagini non vengono né salvate né inviate.</p>
-
-      <h2>10. Nessuna condivisione, nessun tracciamento</h2>
-      <p>beek non contiene pubblicità, né strumenti di analisi o tracciamento, e non condivide dati con terze parti.</p>
-
-      <h2>11. Eliminazione e revoca dell’accesso</h2>
+      <h2>8. Radio Internet (opzionale)</h2>
       <p>
-        Eliminando l’app vengono rimossi tutti i dati salvati localmente. Puoi eliminare autonomamente eventuali backup presenti nel tuo spazio di archiviazione.
-        Puoi revocare l’accesso dell’app in qualsiasi momento: per Google su <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, per Microsoft su <a href="https://account.live.com/consent/Manage">account.live.com/consent/Manage</a>.
-        L’app non modifica né elimina i tuoi file musicali, a meno che tu non attivi esplicitamente la scrittura delle informazioni sui brani.
+        La scheda Radio è nascosta per impostazione predefinita. Se la attivi e cerchi stazioni, beek invia solo il tuo termine di ricerca e i filtri selezionati (come paese, lingua o genere; il paese corrisponde per impostazione predefinita alla regione del tuo iPhone) alla directory pubblica <a href="https://www.radio-browser.info">radio-browser.info</a>.
+        Quando riproduci una stazione, il tuo iPhone si connette direttamente al server di streaming della stazione, che vede il tuo indirizzo IP e i dati tecnici di connessione. Si applica l’informativa sulla privacy della rispettiva directory o stazione.
       </p>
 
-      <h2>12. Contatto via e-mail</h2>
+      <h2>9. Microfono e riconoscimento vocale (opzionali)</h2>
       <p>
-        Se scrivi a <a href="mailto:support@beekaudio.com">support@beekaudio.com</a>, il tuo indirizzo e-mail e il tuo messaggio vengono usati solo per gestire la tua richiesta. Le e-mail in arrivo vengono inoltrate tramite Cloudflare Email Routing.
-        Le richieste di supporto vengono eliminate non appena non sono più necessarie e non sussistono obblighi legali di conservazione.
+        beek accede al microfono solo mentre utilizzi attivamente i comandi vocali. Il riconoscimento vocale viene eseguito sul tuo iPhone ove possibile; se il modello linguistico richiesto non è disponibile sul dispositivo, iOS invia la registrazione audio ad Apple per il riconoscimento, secondo l’<a href="https://www.apple.com/chit/legal/privacy/">Informativa sulla privacy di Apple</a>.
+        beek non memorizza alcuna registrazione vocale.
       </p>
 
-      <h2>13. I tuoi diritti</h2>
+      <h2>10. Foto</h2>
+      <p>Quando importi una playlist da screenshot, scegli tu stesso le immagini. Il riconoscimento del testo viene eseguito sull’iPhone; le immagini non vengono né salvate né inviate.</p>
+
+      <h2>11. Nessuna condivisione, nessun tracciamento</h2>
       <p>
-        Ai sensi della LPD svizzera e del GDPR dell’UE hai il diritto di accedere ai tuoi dati personali, di chiederne la rettifica o la cancellazione, di limitarne il trattamento e di revocare il consenso in qualsiasi momento.
-        Contatta <a href="mailto:support@beekaudio.com">support@beekaudio.com</a>.
+        beek non contiene pubblicità, strumenti di analisi o tracciamento e non condivide dati con terze parti.
+        Oltre alle fonti di archiviazione che scegli tu stesso, beek si connette solo a Radio Browser e alle stazioni radio se utilizzi la funzione radio opzionale, e al riconoscimento vocale di Apple se utilizzi i comandi vocali.
       </p>
 
-      <h2>14. Modifiche</h2>
-      <p>La presente informativa può essere aggiornata, ad esempio in caso di nuove funzionalità dell’app o modifiche normative. Fa stato la versione pubblicata su questa pagina.</p>
+      <h2>12. Revoca dell’accesso e rimozione dei dati locali</h2>
+      <p>
+        La disinstallazione dell’app rimuove il database locale e i file scaricati archiviati sul tuo dispositivo. Tuttavia, le voci del Portachiavi iOS (come i token OAuth e le password NAS) possono persistere dopo l’eliminazione dell’app; ti consigliamo di disconnetterti o rimuovere le tue fonti nell’app prima di disinstallarla.
+        Puoi eliminare direttamente dal tuo spazio di archiviazione eventuali backup salvati.
+        Puoi disconnetterti o rimuovere le fonti cloud nell’app e revocare l’accesso all’account in qualsiasi momento: per Google su <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, per Microsoft su <a href="https://account.live.com/consent/Manage">account.live.com/consent/Manage</a>.
+      </p>
+
+      <h2>13. Contatto via e-mail</h2>
+      <p>
+        Se scrivi a <a href="mailto:support@beekaudio.com">support@beekaudio.com</a>, il tuo indirizzo e-mail e il tuo messaggio vengono utilizzati solo per gestire la tua richiesta. Le e-mail in entrata vengono inoltrate tramite Cloudflare Email Routing.
+        Le richieste di supporto vengono rimosse non appena non sono più necessarie e non sussistono obblighi legali di conservazione.
+      </p>
+
+      <h2>14. I tuoi diritti</h2>
+      <p>
+        Ai sensi della Legge federale svizzera sulla protezione dei dati (LPD) e del GDPR dell’UE hai il diritto di richiedere l’accesso, la rettifica o la cancellazione dei tuoi dati personali, di limitarne il trattamento e di revocare il consenso in qualsiasi momento.
+        Poiché beek archivia tutti i dati dell’app esclusivamente sul tuo dispositivo, puoi esercitare il pieno controllo direttamente nell’app (disconnessione, rimozione delle fonti) o disinstallandola. Per qualsiasi domanda contatta <a href="mailto:support@beekaudio.com">support@beekaudio.com</a>.
+      </p>
+
+      <h2>15. Modifiche</h2>
+      <p>Questa informativa può essere aggiornata, ad esempio in caso di nuove funzioni dell’app o modifiche normative. Fa fede la versione pubblicata su questa pagina.</p>
     </div>
   </main>
 
@@ -224,6 +245,7 @@
         <div class="footer-links">
           <a href="support.html">Supporto</a>
           <a href="privacy.html">Privacy</a>
+          <a href="terms.html">Termini</a>
           <a href="imprint.html">Note legali</a>
         </div>
       </div>

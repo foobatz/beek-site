@@ -145,7 +145,7 @@
       <ul>
         <li><strong>Read Google Drive (<a href="https://developers.google.com/workspace/drive/api/guides/api-specific-auth"><code>https://www.googleapis.com/auth/drive.readonly</code></a>):</strong> used solely to browse your chosen Google Drive folders, read audio file metadata (such as title, artist, album and duration), stream audio files and download files for offline playback on your device. Your music files are accessed strictly read-only.</li>
         <li><strong>App-created backup files (<a href="https://developers.google.com/workspace/drive/api/guides/api-specific-auth"><code>https://www.googleapis.com/auth/drive.file</code></a>):</strong> used solely to save and restore an optional backup file created by beek in your own Drive if you explicitly request a backup. This permission does not grant access to modify or delete your music files or any other files in your Drive.</li>
-        <li><strong>Google account profile (basic sign-in scopes):</strong> signing in with Google also provides your name, email address and profile picture, used solely to display your connected account in the app.</li>
+        <li><strong>Google account profile (basic sign-in scopes):</strong> signing in with Google also provides your name, email address and profile picture; beek only displays your email address to identify the connected account.</li>
         <li><strong>On-device processing only:</strong> all communication occurs directly between your iOS device and Google's official APIs over HTTPS. We do not operate any intermediary or backend servers.</li>
         <li><strong>Local storage &amp; security:</strong> OAuth access and refresh tokens are stored securely in the iOS Keychain on your device. Downloaded audio files and cached metadata are stored exclusively in the app's local sandboxed storage.</li>
         <li><strong>No third-party sharing &amp; no AI training:</strong> we never sell, rent or transfer Google user data — or any metadata derived from Google Drive files — to third parties, advertisers or data brokers. We do not use Google user data to develop, improve or train generalized AI or machine learning models.</li>
@@ -189,13 +189,13 @@
       <h2>7. Backup</h2>
       <p>
         If you ask for it, the app saves a backup to a storage location you choose: locally (a NAS or a folder in the Files app, including iCloud Drive) or in your own cloud storage (Google Drive or Microsoft OneDrive).
-        It contains your playlists, rule-based playlists, favorites, playback statistics, track information edited in the app, your list of sources (name, provider, and for a NAS the server address and user name) without passwords or tokens (NAS user name is included), items excluded from shuffle, settings including equalizer, saved radio stations, and groups marked as “not a duplicate”.
+        It contains your playlists, rule-based playlists, favorites, playback statistics, track information edited in the app, your list of sources (name, provider, and for a NAS the server address and user name) without passwords or tokens, items excluded from shuffle, settings including equalizer, saved radio stations, and groups marked as “not a duplicate”.
         The backup is stored exclusively in your own storage.
       </p>
 
       <h2>8. Internet radio (optional)</h2>
       <p>
-        The Radio tab is hidden by default. If you enable it and search for stations, beek sends only your search term or station name to the public station directory <a href="https://www.radio-browser.info">radio-browser.info</a>.
+        The Radio tab is hidden by default. If you enable it and search for stations, beek sends only your search term and selected filters (such as country, language or genre; the country defaults to your iPhone's region) to the public station directory <a href="https://www.radio-browser.info">radio-browser.info</a>.
         When you play a station, your iPhone connects directly to that station's stream server, which sees your IP address and technical connection data. The privacy policy of the respective directory or station applies.
       </p>
 
