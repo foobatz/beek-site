@@ -216,6 +216,7 @@ header {
 
 .brand-logo-dark,
 .hero-icon.hero-icon-dark,
+.hero-wordmark.hero-wordmark-dark,
 .theme-icon-sun {
   display: none;
 }
@@ -223,12 +224,14 @@ header {
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) .brand-logo-light,
   :root:not([data-theme="light"]) .hero-icon.hero-icon-light,
+  :root:not([data-theme="light"]) .hero-wordmark.hero-wordmark-light,
   :root:not([data-theme="light"]) .theme-icon-moon {
     display: none;
   }
 
   :root:not([data-theme="light"]) .brand-logo-dark,
   :root:not([data-theme="light"]) .hero-icon.hero-icon-dark,
+  :root:not([data-theme="light"]) .hero-wordmark.hero-wordmark-dark,
   :root:not([data-theme="light"]) .theme-icon-sun {
     display: block;
   }
@@ -236,12 +239,14 @@ header {
 
 :root[data-theme="dark"] .brand-logo-light,
 :root[data-theme="dark"] .hero-icon.hero-icon-light,
+:root[data-theme="dark"] .hero-wordmark.hero-wordmark-light,
 :root[data-theme="dark"] .theme-icon-moon {
   display: none;
 }
 
 :root[data-theme="dark"] .brand-logo-dark,
 :root[data-theme="dark"] .hero-icon.hero-icon-dark,
+:root[data-theme="dark"] .hero-wordmark.hero-wordmark-dark,
 :root[data-theme="dark"] .theme-icon-sun {
   display: block;
 }
@@ -455,6 +460,13 @@ main {
   margin-bottom: 40px;
 }
 
+.hero-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
 .hero-icon {
   display: block;
   width: 64px;
@@ -464,8 +476,27 @@ main {
   box-shadow: var(--shadow-icon);
 }
 
+.hero-brand .hero-icon {
+  margin-bottom: 14px;
+}
+
 .hero-icon-dark {
   border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.hero-wordmark {
+  display: block;
+  height: 28px;
+  width: auto;
+  margin-bottom: 6px;
+}
+
+.hero-slogan {
+  font-size: 1rem;
+  font-weight: 560;
+  letter-spacing: -0.01em;
+  color: var(--text);
+  margin: 0;
 }
 
 .hero-eyebrow {
@@ -487,7 +518,7 @@ main {
   text-wrap: balance;
 }
 
-.hero p {
+.hero p:not(.hero-slogan) {
   font-size: 1.04rem;
   color: var(--text-muted);
   margin-bottom: 28px;
@@ -857,6 +888,10 @@ footer {
     margin-bottom: 48px;
   }
 
+  .hero-brand {
+    margin-bottom: 28px;
+  }
+
   .hero-icon {
     width: 72px;
     height: 72px;
@@ -864,11 +899,24 @@ footer {
     border-radius: 17px;
   }
 
+  .hero-brand .hero-icon {
+    margin-bottom: 16px;
+  }
+
+  .hero-wordmark {
+    height: 32px;
+    margin-bottom: 8px;
+  }
+
+  .hero-slogan {
+    font-size: 1.06rem;
+  }
+
   .hero-eyebrow {
     font-size: 0.82rem;
   }
 
-  .hero p {
+  .hero p:not(.hero-slogan) {
     font-size: 1.1rem;
     margin-bottom: 32px;
   }
