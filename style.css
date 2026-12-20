@@ -29,6 +29,7 @@
   --shadow-card: 0 4px 16px rgba(26, 22, 64, 0.06);
   --shadow-menu: 0 12px 32px rgba(26, 22, 64, 0.14), 0 2px 8px rgba(26, 22, 64, 0.06);
   --shadow-icon: 0 14px 32px rgba(74, 44, 230, 0.35), 0 2px 8px rgba(26, 22, 64, 0.08);
+  --border-icon: 0;
   --shadow-btn: 0 2px 10px rgba(74, 44, 230, 0.28);
   --shadow-btn-hover: 0 6px 18px rgba(74, 44, 230, 0.36);
   --focus-ring: #4A2CE6;
@@ -58,6 +59,7 @@
     --shadow-card: 0 6px 20px rgba(0, 0, 0, 0.26);
     --shadow-menu: 0 14px 36px rgba(0, 0, 0, 0.52), 0 2px 10px rgba(0, 0, 0, 0.34);
     --shadow-icon: none;
+    --border-icon: 1px solid rgba(255, 255, 255, 0.12);
     --shadow-btn: 0 2px 12px rgba(90, 60, 255, 0.32);
     --shadow-btn-hover: 0 6px 20px rgba(109, 82, 255, 0.42);
     --focus-ring: #8A7BFF;
@@ -86,6 +88,7 @@
   --shadow-card: 0 6px 20px rgba(0, 0, 0, 0.26);
   --shadow-menu: 0 14px 36px rgba(0, 0, 0, 0.52), 0 2px 10px rgba(0, 0, 0, 0.34);
   --shadow-icon: none;
+  --border-icon: 1px solid rgba(255, 255, 255, 0.12);
   --shadow-btn: 0 2px 12px rgba(90, 60, 255, 0.32);
   --shadow-btn-hover: 0 6px 20px rgba(109, 82, 255, 0.42);
   --focus-ring: #8A7BFF;
@@ -461,10 +464,16 @@ main {
 }
 
 .hero-brand {
-  display: flex;
+  display: inline-flex;
   flex-direction: column;
   align-items: center;
-  margin-bottom: 24px;
+  margin: 0 auto 26px;
+}
+
+.hero-lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
 }
 
 .hero-icon {
@@ -473,30 +482,32 @@ main {
   height: 64px;
   margin: 0 auto 20px;
   border-radius: 15px;
+  border: var(--border-icon);
   box-shadow: var(--shadow-icon);
 }
 
-.hero-brand .hero-icon {
-  margin-bottom: 14px;
-}
-
-.hero-icon-dark {
-  border: 1px solid rgba(255, 255, 255, 0.12);
+.hero-lockup .hero-icon {
+  width: 60px;
+  height: 60px;
+  margin: 0;
+  border-radius: 14px;
+  flex-shrink: 0;
 }
 
 .hero-wordmark {
   display: block;
-  height: 28px;
+  height: 43px;
   width: auto;
-  margin-bottom: 6px;
+  flex-shrink: 0;
 }
 
 .hero-slogan {
-  font-size: 1rem;
-  font-weight: 560;
-  letter-spacing: -0.01em;
+  margin: 14px 0 0;
+  font-size: 1.56rem;
+  font-weight: 740;
+  letter-spacing: -0.028em;
+  line-height: 1.1;
   color: var(--text);
-  margin: 0;
 }
 
 .hero-eyebrow {
@@ -889,7 +900,11 @@ footer {
   }
 
   .hero-brand {
-    margin-bottom: 28px;
+    margin-bottom: 30px;
+  }
+
+  .hero-lockup {
+    gap: 19px;
   }
 
   .hero-icon {
@@ -899,17 +914,20 @@ footer {
     border-radius: 17px;
   }
 
-  .hero-brand .hero-icon {
-    margin-bottom: 16px;
+  .hero-lockup .hero-icon {
+    width: 74px;
+    height: 74px;
+    margin: 0;
+    border-radius: 17px;
   }
 
   .hero-wordmark {
-    height: 32px;
-    margin-bottom: 8px;
+    height: 53px;
   }
 
   .hero-slogan {
-    font-size: 1.06rem;
+    margin-top: 16px;
+    font-size: 1.92rem;
   }
 
   .hero-eyebrow {
