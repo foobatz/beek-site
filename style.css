@@ -478,6 +478,10 @@ main {
   margin-bottom: 12px;
 }
 
+.hero h1 .hl {
+  color: var(--link-accent);
+}
+
 .hero h1 {
   font-size: clamp(2rem, 7vw, 3.25rem);
   font-weight: 760;
@@ -547,6 +551,104 @@ a.btn-primary:hover {
   background: var(--surface-hover);
   border-color: var(--border-strong);
   color: var(--text);
+}
+
+.release-note {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 8px 0;
+  text-wrap: balance;
+  font-size: 0.96rem;
+  font-weight: 600;
+  color: var(--link-accent);
+}
+
+/* App Screenshots */
+.phone {
+  display: block;
+  height: auto;
+  border: 1px solid var(--border-strong);
+  border-radius: 12% / 5.5%;
+  box-shadow: var(--shadow-menu);
+}
+
+.only-dark {
+  display: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .only-light {
+    display: none;
+  }
+
+  :root:not([data-theme="light"]) .only-dark {
+    display: block;
+  }
+}
+
+:root[data-theme="dark"] .only-light {
+  display: none;
+}
+
+:root[data-theme="dark"] .only-dark {
+  display: block;
+}
+
+.hero-phones {
+  position: relative;
+  width: min(100%, 330px);
+  margin: 36px auto 0;
+  padding-bottom: 28px;
+}
+
+.hero-phones .phone-front {
+  position: relative;
+  width: 62%;
+}
+
+.hero-phones .phone-back {
+  position: absolute;
+  top: 28px;
+  right: 0;
+  width: 58%;
+}
+
+.screens {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: min(66%, 250px);
+  gap: 18px;
+  margin-bottom: 28px;
+  padding-bottom: 28px;
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+}
+
+.screens figure {
+  scroll-snap-align: start;
+}
+
+.screens .phone {
+  width: 100%;
+  box-shadow: var(--shadow-card);
+}
+
+.screens figcaption {
+  margin-top: 14px;
+  text-align: center;
+  font-size: 0.94rem;
+  color: var(--text-muted);
+}
+
+.closing {
+  margin-top: 56px;
+  text-align: center;
+  font-size: clamp(1.8rem, 6vw, 2.75rem);
+  font-weight: 760;
+  letter-spacing: -0.035em;
+  line-height: 1.1;
 }
 
 /* Features Grid (Mobile-First: 1 column) */
@@ -914,6 +1016,39 @@ footer {
 
 /* Progressive Enhancement: Wide Desktop (900px+) */
 @media (min-width: 900px) {
+  .hero-app {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 330px;
+    align-items: center;
+    gap: 40px;
+    max-width: none;
+    text-align: left;
+  }
+
+  .hero-app h1 {
+    font-size: 3rem;
+  }
+
+  .hero-app .hero-icon {
+    margin-inline: 0;
+  }
+
+  .hero-app .actions {
+    justify-content: flex-start;
+  }
+
+  .hero-app .hero-phones {
+    width: 100%;
+    margin-top: 0;
+  }
+
+  .screens {
+    grid-auto-flow: row;
+    grid-template-columns: repeat(3, minmax(0, 250px));
+    justify-content: space-between;
+    overflow: visible;
+  }
+
   .grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
