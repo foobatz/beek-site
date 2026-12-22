@@ -109,7 +109,8 @@
   </header>
 
   <main id="main" class="container">
-    <section class="hero">
+    <section class="hero hero-app">
+      <div class="hero-text">
       <img class="hero-icon hero-icon-light" src="../assets/beek-icon.svg" alt="" width="72" height="72" aria-hidden="true">
       <img class="hero-icon hero-icon-dark" src="../assets/beek-icon-dark.svg" alt="" width="72" height="72" aria-hidden="true">
       <span class="hero-eyebrow">Musik-Player für das iPhone</span>
@@ -119,8 +120,14 @@
         Gestreamt oder offline. Kein Abo, keine Werbung, kein Tracking.
       </p>
       <div class="actions">
-        <span class="btn btn-primary" aria-disabled="true">Bald im App Store</span>
+        <span class="release-note">Bald im App Store · Benötigt iOS&nbsp;27</span>
         <a class="btn btn-secondary" href="support.html">Support &amp; FAQ</a>
+      </div>
+      </div>
+      <div class="hero-phones">
+        <img class="phone phone-back" src="../assets/screens/library-dark.webp" alt="" width="600" height="1304" aria-hidden="true">
+        <img class="phone phone-front only-light" src="../assets/screens/player-light.webp" alt="beek-Player mit Cover, Fortschrittsbalken und Wiedergabetasten" width="600" height="1304">
+        <img class="phone phone-front only-dark" src="../assets/screens/player-dark.webp" alt="beek-Player mit Cover, Fortschrittsbalken und Wiedergabetasten" width="600" height="1304">
       </div>
     </section>
 
@@ -136,21 +143,42 @@
           <p>Spiele Titel direkt aus der Cloud ab oder lade Alben und Playlists für Flüge und unterwegs herunter. MP3, AAC/M4A, ALAC, FLAC, WAV und AIFF.</p>
         </article>
         <article class="card">
+          <h3>Playlists &amp; Favoriten importieren</h3>
+          <p>Nimm deine Playlists und Favoriten mit: aus Dateien wie M3U, PLS, XSPF oder CSV, aus eingefügtem Text oder einfach aus Screenshots und Bildschirmaufnahmen.</p>
+        </article>
+        <article class="card">
           <h3>Schnelle Suche</h3>
-          <p>Stöbere nach Ordner, Interpret und Album oder finde jeden Titel sofort – auch in Sammlungen mit tausenden Songs.</p>
+          <p>Stöbere nach Ordner, Interpret und Album oder finde jeden Titel sofort. Regel-Playlists füllen sich nach deinen Vorgaben von selbst.</p>
         </article>
         <article class="card">
           <h3>Titelinformationen &amp; Tags</h3>
-          <p>Ergänze fehlende Titelinformationen und korrigiere Tags für einzelne oder viele Titel gleichzeitig, direkt auf dem iPhone.</p>
+          <p>Korrigiere Titel, Interpret, Album und mehr für einzelne oder viele Titel gleichzeitig, direkt auf dem iPhone.</p>
         </article>
         <article class="card">
-          <h3>Playlist-Import</h3>
-          <p>Übernimm deine Playlists aus anderen Musik-Playern, zum Beispiel als M3U-, PLS- oder XSPF-Dateien.</p>
+          <h3>Und noch mehr</h3>
+          <p>Equalizer, der sich dem Genre jedes Titels anpassen kann, gleiche Lautstärke mit ReplayGain, AirPlay, Duplikat-Suche und Backup von Playlists und Einstellungen in deinem eigenen Speicher.</p>
         </article>
-        <article class="card">
-          <h3>Sicherung &amp; Wiederherstellung</h3>
-          <p>Sichere Playlists, Quellen und Einstellungen an einem Ort deiner Wahl, in deinem eigenen Speicher.</p>
-        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="screens-heading">
+      <h2 id="screens-heading" class="section-title">So sieht beek aus</h2>
+      <div class="screens" tabindex="0" role="group" aria-labelledby="screens-heading">
+        <figure>
+          <img class="phone only-light" src="../assets/screens/library-light.webp" alt="beek-Bibliothek mit zuletzt hinzugefügten Alben und Listen" width="600" height="1304" loading="lazy">
+          <img class="phone only-dark" src="../assets/screens/library-dark.webp" alt="beek-Bibliothek mit zuletzt hinzugefügten Alben und Listen" width="600" height="1304" loading="lazy">
+          <figcaption>Deine Bibliothek auf einen Blick</figcaption>
+        </figure>
+        <figure>
+          <img class="phone only-light" src="../assets/screens/artists-light.webp" alt="Liste der Interpreten mit Covern" width="600" height="1304" loading="lazy">
+          <img class="phone only-dark" src="../assets/screens/artists-dark.webp" alt="Liste der Interpreten mit Covern" width="600" height="1304" loading="lazy">
+          <figcaption>Alle Interpreten mit Cover</figcaption>
+        </figure>
+        <figure>
+          <img class="phone only-light" src="../assets/screens/player-light.webp" alt="beek-Player mit Cover und Wiedergabetasten" width="600" height="1304" loading="lazy">
+          <img class="phone only-dark" src="../assets/screens/player-dark.webp" alt="beek-Player mit Cover und Wiedergabetasten" width="600" height="1304" loading="lazy">
+          <figcaption>Ein Player, der einfach bleibt</figcaption>
+        </figure>
       </div>
     </section>
 
@@ -162,6 +190,8 @@
         Mehr dazu in der <a href="privacy.html">Datenschutzerklärung</a>.
       </p>
     </section>
+
+    <p class="closing" lang="en">Keep your beat.</p>
   </main>
 
   <footer>

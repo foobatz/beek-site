@@ -109,7 +109,8 @@
   </header>
 
   <main id="main" class="container">
-    <section class="hero">
+    <section class="hero hero-app">
+      <div class="hero-text">
       <img class="hero-icon hero-icon-light" src="../assets/beek-icon.svg" alt="" width="72" height="72" aria-hidden="true">
       <img class="hero-icon hero-icon-dark" src="../assets/beek-icon-dark.svg" alt="" width="72" height="72" aria-hidden="true">
       <span class="hero-eyebrow">Reproductor de música para iPhone</span>
@@ -119,8 +120,14 @@
         En streaming o sin conexión. Sin suscripción, sin anuncios, sin rastreo.
       </p>
       <div class="actions">
-        <span class="btn btn-primary" aria-disabled="true">Próximamente en el App Store</span>
+        <span class="release-note">Próximamente en el App Store · Requiere iOS&nbsp;27</span>
         <a class="btn btn-secondary" href="support.html">Soporte y FAQ</a>
+      </div>
+      </div>
+      <div class="hero-phones">
+        <img class="phone phone-back" src="../assets/screens/library-dark.webp" alt="" width="600" height="1304" aria-hidden="true">
+        <img class="phone phone-front only-light" src="../assets/screens/player-light.webp" alt="Reproductor de beek con carátula, barra de progreso y controles de reproducción" width="600" height="1304">
+        <img class="phone phone-front only-dark" src="../assets/screens/player-dark.webp" alt="Reproductor de beek con carátula, barra de progreso y controles de reproducción" width="600" height="1304">
       </div>
     </section>
 
@@ -136,21 +143,42 @@
           <p>Escucha directamente desde la nube o descarga álbumes y playlists para vuelos y desplazamientos. MP3, AAC/M4A, ALAC, FLAC, WAV y AIFF.</p>
         </article>
         <article class="card">
+          <h3>Importar playlists y favoritos</h3>
+          <p>Llévate tus playlists y favoritos: desde archivos como M3U, PLS, XSPF o CSV, desde texto pegado o simplemente desde capturas y grabaciones de pantalla.</p>
+        </article>
+        <article class="card">
           <h3>Búsqueda rápida</h3>
-          <p>Explora por carpeta, artista y álbum, o encuentra cualquier canción al instante, incluso en bibliotecas con miles de temas.</p>
+          <p>Explora por carpeta, artista y álbum, o encuentra cualquier canción al instante. Las playlists inteligentes se llenan solas según tus reglas.</p>
         </article>
         <article class="card">
           <h3>Información y etiquetas</h3>
-          <p>Completa la información que falta y corrige etiquetas de una o muchas canciones a la vez, directamente en tu iPhone.</p>
+          <p>Corrige título, artista, álbum y más de una o muchas canciones a la vez, directamente en tu iPhone.</p>
         </article>
         <article class="card">
-          <h3>Importación de playlists</h3>
-          <p>Trae tus playlists desde otros reproductores de música, por ejemplo como archivos M3U, PLS o XSPF.</p>
+          <h3>Y mucho más</h3>
+          <p>Ecualizador que puede adaptarse al género de cada canción, volumen uniforme con ReplayGain, AirPlay, búsqueda de duplicados y copia de seguridad de playlists y ajustes en tu propio almacenamiento.</p>
         </article>
-        <article class="card">
-          <h3>Copia de seguridad y restauración</h3>
-          <p>Guarda una copia de seguridad de playlists, fuentes y ajustes en el lugar que elijas, en tu propio almacenamiento.</p>
-        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="screens-heading">
+      <h2 id="screens-heading" class="section-title">beek en acción</h2>
+      <div class="screens" tabindex="0" role="group" aria-labelledby="screens-heading">
+        <figure>
+          <img class="phone only-light" src="../assets/screens/library-light.webp" alt="Biblioteca de beek con álbumes añadidos recientemente y listas" width="600" height="1304" loading="lazy">
+          <img class="phone only-dark" src="../assets/screens/library-dark.webp" alt="Biblioteca de beek con álbumes añadidos recientemente y listas" width="600" height="1304" loading="lazy">
+          <figcaption>Tu biblioteca de un vistazo</figcaption>
+        </figure>
+        <figure>
+          <img class="phone only-light" src="../assets/screens/artists-light.webp" alt="Lista de artistas con carátulas" width="600" height="1304" loading="lazy">
+          <img class="phone only-dark" src="../assets/screens/artists-dark.webp" alt="Lista de artistas con carátulas" width="600" height="1304" loading="lazy">
+          <figcaption>Todos los artistas, con carátulas</figcaption>
+        </figure>
+        <figure>
+          <img class="phone only-light" src="../assets/screens/player-light.webp" alt="Reproductor de beek con carátula y controles de reproducción" width="600" height="1304" loading="lazy">
+          <img class="phone only-dark" src="../assets/screens/player-dark.webp" alt="Reproductor de beek con carátula y controles de reproducción" width="600" height="1304" loading="lazy">
+          <figcaption>Un reproductor que no se complica</figcaption>
+        </figure>
       </div>
     </section>
 
@@ -162,6 +190,8 @@
         Consulta la <a href="privacy.html">política de privacidad</a> para más detalles.
       </p>
     </section>
+
+    <p class="closing" lang="en">Keep your beat.</p>
   </main>
 
   <footer>
