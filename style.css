@@ -498,6 +498,17 @@ main {
   text-wrap: pretty;
 }
 
+.hero p.hero-lead {
+  margin-bottom: 0.6rem;
+  color: var(--text);
+  font-weight: 600;
+  text-wrap: balance;
+}
+
+.hero-lead span {
+  display: inline-block;
+}
+
 .hero strong {
   color: var(--text);
   font-weight: 650;
