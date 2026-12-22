@@ -114,12 +114,12 @@
     </div>
 
     <div class="prose">
-      <p><strong>Última actualización:</strong> 19 de diciembre de 2026</p>
+      <p><strong>Última actualización:</strong> 22 de diciembre de 2026</p>
 
       <h2>En resumen</h2>
       <p>
         beek es un reproductor de música local para iOS diseñado para tu propia colección de audio (MP3, AAC/M4A, ALAC, FLAC, WAV y AIFF) desde Google Drive, Microsoft OneDrive, iCloud Drive o la app Archivos, archivos en tu iPhone o un NAS en tu propia red.
-        Proteger tu privacidad es un principio esencial de la app: beek funciona sin servidores backend propios, no realiza solicitudes a servicios de metadatos, no requiere una cuenta de usuario y no incluye SDK de analítica, publicidad ni rastreo de terceros.
+        Proteger tu privacidad es un principio esencial de la app: beek funciona sin servidores backend propios, no realiza solicitudes a servicios de metadatos, no requiere una cuenta de usuario y no incluye SDK de publicidad ni de rastreo. Para iniciar sesión en Google, beek utiliza el SDK oficial de inicio de sesión de Google, que también envía datos a Google para sus propios análisis (véase la sección 3).
         Además de tus propias fuentes de almacenamiento, beek solo se conecta a Radio Browser y a emisoras de radio si utilizas la función opcional de radio, y al reconocimiento de voz de Apple si utilizas comandos de voz.
         Tus archivos de música en Google Drive y Microsoft OneDrive se leen estrictamente en modo de solo lectura; el acceso de escritura se limita únicamente a un archivo de copia de seguridad opcional creado por la app si eliges explícitamente guardar una copia de seguridad en tu nube.
         Esta política sigue la Ley Federal Suiza de Protección de Datos (LPD) y, cuando corresponda, el Reglamento General de Protección de Datos de la UE (RGPD).
@@ -146,6 +146,7 @@
         <li><strong>Lectura de Google Drive (<a href="https://developers.google.com/workspace/drive/api/guides/api-specific-auth"><code>https://www.googleapis.com/auth/drive.readonly</code></a>):</strong> se utiliza únicamente para explorar las carpetas de Google Drive que elijas, leer metadatos de audio (título, artista, álbum y duración), reproducir archivos de audio en streaming y descargar archivos para reproducirlos sin conexión en tu dispositivo. Tus archivos de música se consultan estrictamente en modo de solo lectura.</li>
         <li><strong>Archivos de copia de seguridad creados por la app (<a href="https://developers.google.com/workspace/drive/api/guides/api-specific-auth"><code>https://www.googleapis.com/auth/drive.file</code></a>):</strong> se utiliza únicamente para guardar y restaurar un archivo de copia de seguridad opcional creado por beek en tu propio Drive si solicitas explícitamente una copia de seguridad. Este permiso no otorga acceso para modificar ni eliminar tus archivos de música ni ningún otro archivo de tu Drive.</li>
         <li><strong>Perfil de cuenta de Google (ámbitos básicos de inicio de sesión):</strong> iniciar sesión con Google también proporciona tu nombre, dirección de correo electrónico y foto de perfil; beek solo muestra tu dirección de correo electrónico para identificar la cuenta conectada.</li>
+        <li><strong>SDK de Google Sign-In:</strong> para iniciar sesión, beek utiliza el componente de software oficial de Google (GoogleSignIn). Según Google, puede recopilar tu nombre, dirección de correo electrónico, número de teléfono, ID de usuario, ID del dispositivo, ubicación aproximada, datos de uso y otros datos. Google utiliza estos datos para el inicio de sesión y, en parte, para sus propios análisis. beek no transmite a este SDK ni tus archivos de música ni la información de las canciones. Se aplica la <a href="https://policies.google.com/privacy?hl=es">política de privacidad de Google</a>.</li>
         <li><strong>Procesamiento solo en el dispositivo:</strong> toda la comunicación se produce directamente entre tu dispositivo iOS y las API oficiales de Google mediante HTTPS. No operamos ningún servidor intermediario ni backend.</li>
         <li><strong>Almacenamiento local y seguridad:</strong> los tokens OAuth de acceso y actualización se almacenan de forma segura en el Llavero (Keychain) de iOS de tu dispositivo. Los archivos de audio descargados y los metadatos en caché se guardan exclusivamente en el almacenamiento local aislado de la app.</li>
         <li><strong>Sin intercambio con terceros ni entrenamiento de IA:</strong> nunca vendemos, alquilamos ni transferimos datos de usuarios de Google —ni metadatos derivados de archivos de Google Drive— a terceros, anunciantes ni intermediarios de datos. No utilizamos datos de usuarios de Google para desarrollar, mejorar ni entrenar modelos generalizados de IA o aprendizaje automático.</li>
@@ -210,7 +211,7 @@
 
       <h2>11. Sin compartir datos, sin rastreo</h2>
       <p>
-        beek no contiene publicidad, herramientas de analítica ni de rastreo y no comparte datos con terceros.
+        beek no contiene publicidad ni herramientas de rastreo, no realiza análisis propios y no comparte tu biblioteca musical con terceros. El SDK de Google Sign-In descrito en la sección 3 envía datos a Google.
         Además de las fuentes de almacenamiento que eliges tú mismo, beek solo se conecta a Radio Browser y a emisoras de radio si utilizas la función opcional de radio, y al reconocimiento de voz de Apple si utilizas comandos de voz.
       </p>
 
