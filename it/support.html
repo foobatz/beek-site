@@ -122,51 +122,69 @@
 
     <section aria-labelledby="faq-heading">
       <h2 id="faq-heading" class="section-title">Domande frequenti</h2>
-      <div class="faq">
-        <details>
-          <summary>beek include musica?</summary>
-          <p>No. beek riproduce i tuoi file musicali. Con i brani di prova puoi prima provare l’app.</p>
-        </details>
-        <details>
-          <summary>Quale iPhone mi serve?</summary>
-          <p>Qualsiasi iPhone con iOS 27 o versioni successive.</p>
-        </details>
-        <details>
-          <summary>Come aggiungo la mia musica?</summary>
-          <p>Alla prima apertura di beek, scegli dove si trova la tua musica: Google Drive, OneDrive, iCloud Drive, su questo iPhone o su un NAS. Poi seleziona la cartella che contiene i brani. Puoi aggiungere altre fonti in seguito nelle Impostazioni di beek.</p>
-        </details>
-        <details>
-          <summary>Quali playlist e preferiti posso importare?</summary>
-          <p><strong>Screenshot e registrazioni dello schermo:</strong> nessuna esportazione necessaria. Fai degli screenshot di una playlist in un’altra app oppure registra lo schermo mentre la scorri lentamente. beek legge i titoli direttamente sul tuo iPhone.</p>
-          <p><strong>File:</strong> M3U, M3U8, PLS, XSPF, WPL, ZPL, CSV, TSV, TXT, JSON e librerie di iTunes o Apple Music esportate in XML. Puoi importare più file alla volta.</p>
-          <p><strong>Testo:</strong> incolla un elenco con un brano per riga, ad esempio “Artista - Titolo”.</p>
-          <p><strong>Preferiti:</strong> importa allo stesso modo i brani che ami da un’altra app. beek li aggiunge ai tuoi preferiti e mantiene quelli che hai già.</p>
-          <p>beek confronta le voci con la musica nella tua libreria, quindi vengono aggiunti solo i brani che hai già. Per una singola playlist puoi controllare le corrispondenze prima di salvare.</p>
-        </details>
-        <details>
-          <summary>Quali formati audio sono supportati?</summary>
-          <p>MP3, AAC/M4A, ALAC, FLAC, WAV e AIFF.</p>
-        </details>
-        <details>
-          <summary>Quale NAS funziona con beek?</summary>
-          <p>Qualsiasi NAS o server nella tua rete domestica che offra WebDAV.</p>
-        </details>
-        <details>
-          <summary>beek modifica i miei file musicali?</summary>
-          <p>Non per impostazione predefinita: le tue modifiche restano in beek. Per i file MP3 sul tuo iPhone, in iCloud Drive o su un NAS puoi scegliere di scriverle anche nei file. beek non modifica mai i file musicali in Google Drive o OneDrive.</p>
-        </details>
-        <details>
-          <summary>Come funziona la riproduzione offline?</summary>
-          <p>Scarica brani, album o playlist in beek. La musica scaricata continua a essere riprodotta anche in modalità Uso in aereo o senza campo.</p>
-        </details>
-        <details>
-          <summary>Come eseguo il backup o il ripristino delle playlist?</summary>
-          <p>Nelle Impostazioni di beek apri Backup e ripristino e scegli dove salvare il backup: Google Drive, Microsoft OneDrive, un NAS o una cartella nell’app File (incluso iCloud Drive). Il backup include le tue playlist, l’elenco delle fonti (senza password) e le impostazioni.</p>
-        </details>
-        <details>
-          <summary>Come posso revocare l’accesso a Google Drive o OneDrive?</summary>
-          <p>Rimuovi la fonte in beek oppure revoca l’accesso in qualsiasi momento dal tuo account: per Google su <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, per Microsoft su <a href="https://account.live.com/consent/Manage">account.live.com/consent/Manage</a>.</p>
-        </details>
+      <div class="faq-group" id="start">
+        <h3>Primi passi</h3>
+        <div class="faq">
+          <details>
+            <summary>beek include musica?</summary>
+            <p>No. beek riproduce i tuoi file musicali. Con i brani di prova puoi prima provare l’app.</p>
+          </details>
+          <details>
+            <summary>Quale iPhone mi serve?</summary>
+            <p>Qualsiasi iPhone con iOS 27 o versioni successive.</p>
+          </details>
+          <details>
+            <summary>Come aggiungo la mia musica?</summary>
+            <p>Alla prima apertura di beek, scegli dove si trova la tua musica: Google Drive, OneDrive, iCloud Drive, su questo iPhone o su un NAS. Poi seleziona la cartella che contiene i brani. Puoi aggiungere altre fonti in seguito nelle Impostazioni di beek.</p>
+          </details>
+          <details>
+            <summary>Quale NAS funziona con beek?</summary>
+            <p>Qualsiasi NAS o server nella tua rete domestica che offra WebDAV.</p>
+          </details>
+        </div>
+      </div>
+      <div class="faq-group" id="listening">
+        <h3>Ascoltare</h3>
+        <div class="faq">
+          <details>
+            <summary>Quali formati audio sono supportati?</summary>
+            <p>MP3, AAC/M4A, ALAC, FLAC, WAV e AIFF.</p>
+          </details>
+          <details>
+            <summary>Come funziona la riproduzione offline?</summary>
+            <p>Scarica brani, album o playlist in beek. La musica scaricata continua a essere riprodotta anche in modalità Uso in aereo o senza campo.</p>
+          </details>
+        </div>
+      </div>
+      <div class="faq-group" id="playlists">
+        <h3>Playlist e backup</h3>
+        <div class="faq">
+          <details>
+            <summary>Quali playlist e preferiti posso importare?</summary>
+            <p><strong>Screenshot e registrazioni dello schermo:</strong> nessuna esportazione necessaria. Fai degli screenshot di una playlist in un’altra app oppure registra lo schermo mentre la scorri lentamente. beek legge i titoli direttamente sul tuo iPhone.</p>
+            <p><strong>File:</strong> M3U, M3U8, PLS, XSPF, WPL, ZPL, CSV, TSV, TXT, JSON e librerie di iTunes o Apple Music esportate in XML. Puoi importare più file alla volta.</p>
+            <p><strong>Testo:</strong> incolla un elenco con un brano per riga, ad esempio “Artista - Titolo”.</p>
+            <p><strong>Preferiti:</strong> importa allo stesso modo i brani che ami da un’altra app. beek li aggiunge ai tuoi preferiti e mantiene quelli che hai già.</p>
+            <p>beek confronta le voci con la musica nella tua libreria, quindi vengono aggiunti solo i brani che hai già. Per una singola playlist puoi controllare le corrispondenze prima di salvare.</p>
+          </details>
+          <details>
+            <summary>Come eseguo il backup o il ripristino delle playlist?</summary>
+            <p>Nelle Impostazioni di beek apri Backup e ripristino e scegli dove salvare il backup: Google Drive, Microsoft OneDrive, un NAS o una cartella nell’app File (incluso iCloud Drive). Il backup include le tue playlist, l’elenco delle fonti (senza password) e le impostazioni.</p>
+          </details>
+        </div>
+      </div>
+      <div class="faq-group" id="files">
+        <h3>File e accesso</h3>
+        <div class="faq">
+          <details>
+            <summary>beek modifica i miei file musicali?</summary>
+            <p>Non per impostazione predefinita: le tue modifiche restano in beek. Per i file MP3 sul tuo iPhone, in iCloud Drive o su un NAS puoi scegliere di scriverle anche nei file. beek non modifica mai i file musicali in Google Drive o OneDrive.</p>
+          </details>
+          <details>
+            <summary>Come posso revocare l’accesso a Google Drive o OneDrive?</summary>
+            <p>Rimuovi la fonte in beek oppure revoca l’accesso in qualsiasi momento dal tuo account: per Google su <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, per Microsoft su <a href="https://account.live.com/consent/Manage">account.live.com/consent/Manage</a>.</p>
+          </details>
+        </div>
       </div>
     </section>
   </main>

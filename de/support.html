@@ -122,51 +122,69 @@
 
     <section aria-labelledby="faq-heading">
       <h2 id="faq-heading" class="section-title">Häufig gestellte Fragen</h2>
-      <div class="faq">
-        <details>
-          <summary>Ist in beek Musik enthalten?</summary>
-          <p>Nein. beek spielt deine eigenen Musikdateien ab. Mit Probetracks kannst du die App vorher ausprobieren.</p>
-        </details>
-        <details>
-          <summary>Welches iPhone brauche ich?</summary>
-          <p>Jedes iPhone mit iOS 27 oder neuer.</p>
-        </details>
-        <details>
-          <summary>Wie füge ich meine Musik hinzu?</summary>
-          <p>Beim ersten Öffnen von beek wählst du aus, wo deine Musik liegt: Google Drive, OneDrive, iCloud Drive, auf diesem iPhone oder auf einem NAS. Danach wählst du den Ordner mit deiner Musik aus. Weitere Quellen kannst du später jederzeit in den Einstellungen hinzufügen.</p>
-        </details>
-        <details>
-          <summary>Welche Playlists und Favoriten kann ich importieren?</summary>
-          <p><strong>Screenshots und Bildschirmaufnahmen:</strong> ganz ohne Export. Mache Screenshots einer Playlist in einer anderen App oder nimm den Bildschirm auf, während du langsam durch die Playlist scrollst. beek liest die Titel direkt auf deinem iPhone.</p>
-          <p><strong>Dateien:</strong> M3U, M3U8, PLS, XSPF, WPL, ZPL, CSV, TSV, TXT, JSON sowie als XML exportierte Mediatheken aus iTunes oder Apple Music. Du kannst mehrere Dateien auf einmal importieren.</p>
-          <p><strong>Text:</strong> Füge eine Liste mit einem Titel pro Zeile ein, zum Beispiel «Interpret - Titel».</p>
-          <p><strong>Favoriten:</strong> Übernimm deine Lieblingssongs aus einer anderen App auf denselben Wegen. beek fügt sie deinen Favoriten hinzu, bestehende bleiben erhalten.</p>
-          <p>beek gleicht die Einträge mit der Musik in deiner Bibliothek ab. Hinzugefügt werden also nur Titel, die du bereits hast. Bei einer einzelnen Playlist kannst du die Treffer vor dem Sichern prüfen.</p>
-        </details>
-        <details>
-          <summary>Welche Audioformate werden unterstützt?</summary>
-          <p>MP3, AAC/M4A, ALAC, FLAC, WAV und AIFF.</p>
-        </details>
-        <details>
-          <summary>Welches NAS funktioniert mit beek?</summary>
-          <p>Jedes NAS und jeder Server in deinem Heimnetzwerk mit WebDAV.</p>
-        </details>
-        <details>
-          <summary>Verändert beek meine Musikdateien?</summary>
-          <p>Standardmässig nicht: Deine Änderungen bleiben in beek. Bei MP3-Dateien auf deinem iPhone, in iCloud Drive oder auf einem NAS kannst du sie auf Wunsch auch in die Dateien schreiben lassen. Musikdateien in Google Drive oder OneDrive verändert beek nie.</p>
-        </details>
-        <details>
-          <summary>Wie funktioniert die Offline-Wiedergabe?</summary>
-          <p>Lade Titel, Alben oder Playlists in beek herunter. Heruntergeladene Musik läuft auch im Flugmodus oder ohne Empfang weiter.</p>
-        </details>
-        <details>
-          <summary>Wie sichere oder stelle ich meine Playlists wieder her?</summary>
-          <p>Öffne in den Einstellungen den Bereich Backup &amp; Wiederherstellen und wähle den Speicherort: Google Drive, Microsoft OneDrive, ein NAS oder einen Ordner in der Dateien-App (einschliesslich iCloud Drive). Die Sicherung enthält deine Playlists, die Liste deiner Quellen (ohne Passwörter) und deine Einstellungen.</p>
-        </details>
-        <details>
-          <summary>Wie kann ich den Zugriff auf Google Drive oder OneDrive widerrufen?</summary>
-          <p>Entferne die Quelle in beek oder widerrufe den Zugriff jederzeit direkt in deinem Konto: bei Google unter <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, bei Microsoft unter <a href="https://account.live.com/consent/Manage">account.live.com/consent/Manage</a>.</p>
-        </details>
+      <div class="faq-group" id="start">
+        <h3>Erste Schritte</h3>
+        <div class="faq">
+          <details>
+            <summary>Ist in beek Musik enthalten?</summary>
+            <p>Nein. beek spielt deine eigenen Musikdateien ab. Mit Probetracks kannst du die App vorher ausprobieren.</p>
+          </details>
+          <details>
+            <summary>Welches iPhone brauche ich?</summary>
+            <p>Jedes iPhone mit iOS 27 oder neuer.</p>
+          </details>
+          <details>
+            <summary>Wie füge ich meine Musik hinzu?</summary>
+            <p>Beim ersten Öffnen von beek wählst du aus, wo deine Musik liegt: Google Drive, OneDrive, iCloud Drive, auf diesem iPhone oder auf einem NAS. Danach wählst du den Ordner mit deiner Musik aus. Weitere Quellen kannst du später jederzeit in den Einstellungen hinzufügen.</p>
+          </details>
+          <details>
+            <summary>Welches NAS funktioniert mit beek?</summary>
+            <p>Jedes NAS und jeder Server in deinem Heimnetzwerk mit WebDAV.</p>
+          </details>
+        </div>
+      </div>
+      <div class="faq-group" id="listening">
+        <h3>Musik hören</h3>
+        <div class="faq">
+          <details>
+            <summary>Welche Audioformate werden unterstützt?</summary>
+            <p>MP3, AAC/M4A, ALAC, FLAC, WAV und AIFF.</p>
+          </details>
+          <details>
+            <summary>Wie funktioniert die Offline-Wiedergabe?</summary>
+            <p>Lade Titel, Alben oder Playlists in beek herunter. Heruntergeladene Musik läuft auch im Flugmodus oder ohne Empfang weiter.</p>
+          </details>
+        </div>
+      </div>
+      <div class="faq-group" id="playlists">
+        <h3>Playlists &amp; Backup</h3>
+        <div class="faq">
+          <details>
+            <summary>Welche Playlists und Favoriten kann ich importieren?</summary>
+            <p><strong>Screenshots und Bildschirmaufnahmen:</strong> ganz ohne Export. Mache Screenshots einer Playlist in einer anderen App oder nimm den Bildschirm auf, während du langsam durch die Playlist scrollst. beek liest die Titel direkt auf deinem iPhone.</p>
+            <p><strong>Dateien:</strong> M3U, M3U8, PLS, XSPF, WPL, ZPL, CSV, TSV, TXT, JSON sowie als XML exportierte Mediatheken aus iTunes oder Apple Music. Du kannst mehrere Dateien auf einmal importieren.</p>
+            <p><strong>Text:</strong> Füge eine Liste mit einem Titel pro Zeile ein, zum Beispiel «Interpret - Titel».</p>
+            <p><strong>Favoriten:</strong> Übernimm deine Lieblingssongs aus einer anderen App auf denselben Wegen. beek fügt sie deinen Favoriten hinzu, bestehende bleiben erhalten.</p>
+            <p>beek gleicht die Einträge mit der Musik in deiner Bibliothek ab. Hinzugefügt werden also nur Titel, die du bereits hast. Bei einer einzelnen Playlist kannst du die Treffer vor dem Sichern prüfen.</p>
+          </details>
+          <details>
+            <summary>Wie sichere oder stelle ich meine Playlists wieder her?</summary>
+            <p>Öffne in den Einstellungen den Bereich Backup &amp; Wiederherstellen und wähle den Speicherort: Google Drive, Microsoft OneDrive, ein NAS oder einen Ordner in der Dateien-App (einschliesslich iCloud Drive). Die Sicherung enthält deine Playlists, die Liste deiner Quellen (ohne Passwörter) und deine Einstellungen.</p>
+          </details>
+        </div>
+      </div>
+      <div class="faq-group" id="files">
+        <h3>Dateien &amp; Zugriff</h3>
+        <div class="faq">
+          <details>
+            <summary>Verändert beek meine Musikdateien?</summary>
+            <p>Standardmässig nicht: Deine Änderungen bleiben in beek. Bei MP3-Dateien auf deinem iPhone, in iCloud Drive oder auf einem NAS kannst du sie auf Wunsch auch in die Dateien schreiben lassen. Musikdateien in Google Drive oder OneDrive verändert beek nie.</p>
+          </details>
+          <details>
+            <summary>Wie kann ich den Zugriff auf Google Drive oder OneDrive widerrufen?</summary>
+            <p>Entferne die Quelle in beek oder widerrufe den Zugriff jederzeit direkt in deinem Konto: bei Google unter <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, bei Microsoft unter <a href="https://account.live.com/consent/Manage">account.live.com/consent/Manage</a>.</p>
+          </details>
+        </div>
       </div>
     </section>
   </main>

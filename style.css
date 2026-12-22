@@ -802,6 +802,39 @@ a.btn-primary:hover {
   max-width: 740px;
 }
 
+.faq-group {
+  margin-top: 32px;
+}
+
+.faq-group h3 {
+  font-size: 1.15rem;
+  letter-spacing: -0.01em;
+}
+
+.faq-group .faq {
+  margin-top: 14px;
+}
+
+@media (min-width: 760px) {
+  .faq-group {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 32px;
+    margin-top: 24px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+  }
+
+  .faq-group h3 {
+    margin-top: 16px;
+  }
+
+  .faq-group .faq {
+    margin-top: 0;
+    max-width: none;
+  }
+}
+
 .faq details {
   background: var(--bg-subtle);
   border: 1px solid var(--border);
