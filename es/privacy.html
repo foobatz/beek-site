@@ -118,7 +118,7 @@
 
       <h2>En resumen</h2>
       <p>
-        beek es un reproductor de música local para iOS diseñado para tu propia colección de audio (MP3, AAC/M4A, ALAC, FLAC, OGG Vorbis, Opus, WAV y AIFF) desde Google Drive, Microsoft OneDrive, iCloud Drive o la app Archivos, archivos en tu iPhone o un NAS en tu propia red.
+        beek es un reproductor de música local para iOS diseñado para tu propia colección de audio (MP3, AAC/M4A, ALAC, FLAC, OGG Vorbis, Opus, WAV y AIFF) desde Google Drive, Microsoft OneDrive, Dropbox, iCloud Drive o la app Archivos, archivos en tu iPhone o un NAS en tu propia red.
         Proteger tu privacidad es un principio esencial de la app: beek funciona sin servidores backend propios, no realiza solicitudes a servicios de metadatos, no requiere una cuenta de usuario y no incluye SDK de publicidad ni de rastreo. Para iniciar sesión en Google, beek utiliza el SDK oficial de inicio de sesión de Google, que también envía datos a Google para sus propios análisis (véase la sección 3).
         Además de tus propias fuentes de almacenamiento, beek solo se conecta a Radio Browser y a emisoras de radio si utilizas la función opcional de radio, y al reconocimiento de voz de Apple si utilizas comandos de voz.
         Tus archivos de música en Google Drive y Microsoft OneDrive se leen estrictamente en modo de solo lectura; el acceso de escritura se limita únicamente a un archivo de copia de seguridad opcional creado por la app si eliges explícitamente guardar una copia de seguridad en tu nube.
@@ -172,13 +172,26 @@
         Puedes cerrar sesión o eliminar OneDrive en la app y revocar el acceso en cualquier momento en <a href="https://account.live.com/consent/Manage">account.live.com/consent/Manage</a>.
       </p>
 
-      <h2>5. iCloud Drive, app Archivos y NAS</h2>
+      <h2>5. Integración con Dropbox (opcional)</h2>
+      <p>Si añades Dropbox como fuente e inicias sesión con tu cuenta de Dropbox, la app utiliza estos permisos:</p>
+      <ul>
+        <li><strong>Lista de archivos (<code>files.metadata.read</code>):</strong> se utiliza únicamente para explorar tus carpetas y encontrar los archivos de música en la carpeta elegida.</li>
+        <li><strong>Lectura de archivos (<code>files.content.read</code>):</strong> se utiliza únicamente para leer información de las pistas, reproducir archivos de audio en streaming, descargarlos para escucharlos sin conexión y restaurar una copia de seguridad.</li>
+        <li><strong>Lectura de la cuenta (<code>account_info.read</code>):</strong> solo para mostrar tu cuenta (dirección de correo electrónico) en la app.</li>
+        <li><strong>Guardar la copia de seguridad (<code>files.content.write</code>):</strong> la app solo solicita este permiso cuando eliges Dropbox como ubicación de tu copia de seguridad. Se utiliza únicamente para guardar, actualizar y eliminar archivos en la carpeta «beek Backup». Dropbox no ofrece un permiso limitado a una sola carpeta, por lo que técnicamente se aplica a todos los archivos de tu Dropbox.</li>
+      </ul>
+      <p>
+        Toda la comunicación se produce directamente entre tu dispositivo iOS y las API oficiales de Dropbox mediante HTTPS, y los tokens OAuth se almacenan de forma segura en el Llavero de iOS. beek no utiliza ningún SDK de Dropbox. Se aplica la <a href="https://www.dropbox.com/privacy">política de privacidad de Dropbox</a>.
+        Puedes cerrar sesión o eliminar Dropbox en la app y revocar el acceso en cualquier momento en <a href="https://www.dropbox.com/account/connected_apps">dropbox.com/account/connected_apps</a>.
+      </p>
+
+      <h2>6. iCloud Drive, app Archivos y NAS</h2>
       <p>
         La app lee carpetas de iCloud Drive, la app Archivos o tu iPhone solo cuando las seleccionas explícitamente.
         Para un NAS introduces tú mismo la dirección, el nombre de usuario y la contraseña; la conexión se realiza directamente entre tu iPhone y el NAS. iOS solicita una sola vez permiso para acceder a la red local con este fin.
       </p>
 
-      <h2>6. Procesamiento local y almacenamiento en el dispositivo</h2>
+      <h2>7. Procesamiento local y almacenamiento en el dispositivo</h2>
       <p>Todos los archivos de audio locales y los datos de la app permanecen exclusivamente en tu dispositivo iOS:</p>
       <ul>
         <li>Un índice de tus archivos de música (nombres de archivo, rutas, información de las pistas), playlists, historial y estadísticas de reproducción y preferencias, guardados en la base de datos local de la app.</li>
@@ -187,54 +200,54 @@
       </ul>
       <p>No recopilamos, accedemos ni transmitimos tu biblioteca musical local a ningún servidor. Estos datos no salen de tu dispositivo, salvo cuando exportas una copia de seguridad opcional.</p>
 
-      <h2>7. Copia de seguridad (Backup)</h2>
+      <h2>8. Copia de seguridad (Backup)</h2>
       <p>
-        Si lo solicitas, la app guarda una copia de seguridad en la ubicación que elijas: en local (un NAS o una carpeta en la app Archivos, incluido iCloud Drive) o en tu propio almacenamiento en la nube (Google Drive o Microsoft OneDrive).
+        Si lo solicitas, la app guarda una copia de seguridad en la ubicación que elijas: en local (un NAS o una carpeta en la app Archivos, incluido iCloud Drive) o en tu propio almacenamiento en la nube (Google Drive, Microsoft OneDrive o Dropbox).
         Contiene tus playlists, playlists inteligentes, favoritos, estadísticas de reproducción, información de pistas editada en la app, tu lista de fuentes (nombre, proveedor y, para un NAS, dirección del servidor y nombre de usuario) sin contraseñas ni tokens, elementos excluidos de la reproducción aleatoria, ajustes incluido el ecualizador, emisoras de radio guardadas y grupos marcados como «no es un duplicado».
         La copia de seguridad se almacena exclusivamente en tu propio almacenamiento.
       </p>
 
-      <h2>8. Radio por Internet (opcional)</h2>
+      <h2>9. Radio por Internet (opcional)</h2>
       <p>
         La pestaña Radio está oculta de forma predeterminada. Si la activas y buscas emisoras, beek envía únicamente tu término de búsqueda y los filtros seleccionados (como país, idioma o género; el país toma por defecto la región de tu iPhone) al directorio público de emisoras <a href="https://www.radio-browser.info">radio-browser.info</a>.
         Al reproducir una emisora, tu iPhone se conecta directamente al servidor de streaming de dicha emisora, que ve tu dirección IP y los datos técnicos de conexión. Se aplica la política de privacidad del directorio o emisora correspondiente.
       </p>
 
-      <h2>9. Micrófono y reconocimiento de voz (opcionales)</h2>
+      <h2>10. Micrófono y reconocimiento de voz (opcionales)</h2>
       <p>
         beek accede al micrófono únicamente mientras utilizas activamente los comandos de voz. El reconocimiento de voz se ejecuta en tu iPhone siempre que sea posible; si el modelo de idioma necesario no está disponible en el dispositivo, iOS envía la grabación de audio a Apple para su reconocimiento, sujeta a la <a href="https://www.apple.com/es/legal/privacy/">Política de privacidad de Apple</a>.
         beek no almacena ninguna grabación de voz.
       </p>
 
-      <h2>10. Fotos</h2>
+      <h2>11. Fotos</h2>
       <p>Al importar una playlist desde capturas de pantalla, eliges las imágenes tú mismo. El reconocimiento de texto se ejecuta en el iPhone; las imágenes no se guardan ni se envían.</p>
 
-      <h2>11. Sin compartir datos, sin rastreo</h2>
+      <h2>12. Sin compartir datos, sin rastreo</h2>
       <p>
         beek no contiene publicidad ni herramientas de rastreo, no realiza análisis propios y no comparte tu biblioteca musical con terceros. El SDK de Google Sign-In descrito en la sección 3 envía datos a Google.
         Además de las fuentes de almacenamiento que eliges tú mismo, beek solo se conecta a Radio Browser y a emisoras de radio si utilizas la función opcional de radio, y al reconocimiento de voz de Apple si utilizas comandos de voz.
       </p>
 
-      <h2>12. Revocación del acceso y eliminación de datos locales</h2>
+      <h2>13. Revocación del acceso y eliminación de datos locales</h2>
       <p>
         Desinstalar la app elimina la base de datos local y los archivos descargados almacenados en tu dispositivo. Sin embargo, las entradas del Llavero de iOS (como los tokens OAuth y las contraseñas de NAS) pueden persistir tras eliminar la app; recomendamos cerrar sesión o eliminar tus fuentes en la app antes de desinstalarla.
         Las copias de seguridad guardadas en tu propio almacenamiento las eliminas tú mismo directamente allí.
         Puedes cerrar sesión o eliminar fuentes en la nube en la app y revocar el acceso de la cuenta en cualquier momento: para Google en <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, para Microsoft en <a href="https://account.live.com/consent/Manage">account.live.com/consent/Manage</a>.
       </p>
 
-      <h2>13. Contacto por correo electrónico</h2>
+      <h2>14. Contacto por correo electrónico</h2>
       <p>
         Si escribes a <a href="mailto:support@beekaudio.com">support@beekaudio.com</a>, tu dirección de correo electrónico y tu mensaje se utilizan únicamente para atender tu consulta. Los correos entrantes se reenvían mediante Cloudflare Email Routing.
         Las solicitudes de soporte se eliminan una vez que dejan de ser necesarias y no existe ninguna obligación legal de conservación.
       </p>
 
-      <h2>14. Tus derechos</h2>
+      <h2>15. Tus derechos</h2>
       <p>
         En virtud de la Ley Federal Suiza de Protección de Datos (LPD) y el RGPD de la UE, tienes derecho a solicitar el acceso, la rectificación o la supresión de tus datos personales, a limitar su tratamiento y a retirar tu consentimiento en cualquier momento.
         Dado que beek guarda todos los datos de la app exclusivamente en tu dispositivo, puedes ejercer el control total directamente dentro de la app (cerrar sesión, eliminar fuentes) o desinstalándola. Para cualquier pregunta, escribe a <a href="mailto:support@beekaudio.com">support@beekaudio.com</a>.
       </p>
 
-      <h2>15. Cambios</h2>
+      <h2>16. Cambios</h2>
       <p>Esta política puede actualizarse, por ejemplo ante nuevas funciones de la app o cambios legales. Se aplica la versión publicada en esta página.</p>
     </div>
   </main>
