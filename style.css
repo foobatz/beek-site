@@ -1098,6 +1098,48 @@ footer {
   }
 }
 
+/* Error page (404.html): "hidden track" */
+.not-found {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 74vh;
+  min-height: 74svh;
+  padding: 48px 0;
+  text-align: center;
+}
+
+.not-found-face {
+  margin-bottom: 34px;
+  color: var(--link-accent);
+  font-size: 8.5rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.not-found h1 {
+  margin-bottom: 16px;
+  font-size: 2.3rem;
+  line-height: 1.1;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+.not-found p {
+  max-width: 30em;
+  margin-bottom: 38px;
+  color: var(--text-muted);
+  font-size: 1.2rem;
+  text-wrap: balance;
+}
+
+@media (min-width: 720px) {
+  .not-found-face { font-size: 11rem; }
+  .not-found h1 { font-size: 3.2rem; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

@@ -13,6 +13,7 @@ Zusätzlich weiterhin unter https://foobatz.github.io/beek-site/ (GitHub Pages).
 ## Weiterleitungen & Assets
 
 - `datenschutz/` leitet auf `/de/privacy` weiter, damit alte Links (z. B. im Google-Zustimmungsbildschirm) funktionieren. Auf Cloudflare übernimmt das `_redirects`.
+- `404.html` (auch in `de/`, `fr/`, `it/`, `es/`) ist die Fehlerseite („Hidden Track“) und liefert auf Cloudflare den Status 404. Ihre Links beginnen als einzige mit `/`, weil sie unter jeder Adresse erscheinen kann.
 - Web-Assets (Favicons, Apple Touch Icon, Android/PWA-Icons, `site.webmanifest`, `og-image.png`) liegen im Root; die SVG-Logos und das App-Icon liegen in `assets/`.
 
 ## Hinweise zur Pflege
