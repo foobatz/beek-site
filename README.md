@@ -19,4 +19,4 @@ Zusätzlich weiterhin unter https://foobatz.github.io/beek-site/ (GitHub Pages).
 
 - Inhalte und Datenschutzerklärung müssen in allen fünf Sprachfassungen (EN, DE, FR, IT, ES) synchron gehalten werden; auf Deutsch gilt durchgängig Schweizer Rechtschreibung (`ss`).
 - Layouts und CSS folgen dem **Mobile-First-Ansatz** (`@media (min-width: ...)`).
-- Links und Asset-Pfade (auch in `site.webmanifest`) immer relativ halten (`support.html`, `../style.css`, `../icon.svg`), damit die Seite auch unter `/beek-site/` auf GitHub Pages funktioniert. Nur `canonical`, `hreflang` und Open-Graph-URLs bleiben absolut (`https://beekaudio.com/...`).
+- Links und Asset-Pfade (auch in `site.webmanifest`) immer relativ halten und ohne `.html` schreiben (`support`, Startseite `./`, `../style.css`, `../icon.svg`), damit die Seite auch unter `/beek-site/` auf GitHub Pages funktioniert. Nur `canonical`, `hreflang` und Open-Graph-URLs bleiben absolut (`https://beekaudio.com/...`).
