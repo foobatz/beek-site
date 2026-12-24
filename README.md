@@ -10,14 +10,14 @@ Zusätzlich weiterhin unter https://foobatz.github.io/beek-site/ (GitHub Pages).
 | Datenschutz | `privacy.html` (`/privacy`) | `de/privacy.html` (`/de/privacy`) | `fr/privacy.html` (`/fr/privacy`) | `it/privacy.html` (`/it/privacy`) | `es/privacy.html` (`/es/privacy`) |
 | Impressum | `imprint.html` (`/imprint`) | `de/imprint.html` (`/de/imprint`) | `fr/imprint.html` (`/fr/imprint`) | `it/imprint.html` (`/it/imprint`) | `es/imprint.html` (`/es/imprint`) |
 
-Landingpages für die Google-Suche (vorerst nur EN und DE, FR/IT/ES folgen; `hreflang` nur für vorhandene Sprachen):
+Landingpages für die Google-Suche (alle fünf Sprachen, gegenseitig per `hreflang` verknüpft):
 
-| Thema | Englisch | Deutsch |
-|---|---|---|
-| FLAC | `/flac-player-iphone/` | `/de/flac-player-iphone/` |
-| NAS | `/nas-music-player-iphone/` | `/de/nas-musikplayer-iphone/` |
-| Cloud | `/cloud-music-player-iphone/` | `/de/cloud-musikplayer-iphone/` |
-| Playlist-Import | `/import-playlists-iphone/` | `/de/playlists-importieren-iphone/` |
+| Thema | EN | DE | FR | IT | ES |
+|---|---|---|---|---|---|
+| FLAC | `/flac-player-iphone/` | `/de/flac-player-iphone/` | `/fr/lecteur-flac-iphone/` | `/it/lettore-flac-iphone/` | `/es/reproductor-flac-iphone/` |
+| NAS | `/nas-music-player-iphone/` | `/de/nas-musikplayer-iphone/` | `/fr/lecteur-musique-nas-iphone/` | `/it/lettore-musicale-nas-iphone/` | `/es/reproductor-musica-nas-iphone/` |
+| Cloud | `/cloud-music-player-iphone/` | `/de/cloud-musikplayer-iphone/` | `/fr/lecteur-musique-cloud-iphone/` | `/it/lettore-musicale-cloud-iphone/` | `/es/reproductor-musica-nube-iphone/` |
+| Playlist-Import | `/import-playlists-iphone/` | `/de/playlists-importieren-iphone/` | `/fr/importer-playlists-iphone/` | `/it/importare-playlist-iphone/` | `/es/importar-playlists-iphone/` |
 
 Neue Seiten immer auch in `sitemap.xml` eintragen.
 

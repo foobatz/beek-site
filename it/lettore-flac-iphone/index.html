@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lettore FLAC per iPhone (offline e lossless) - beek</title>
+  <meta name="description" content="Riproduci FLAC e altra musica lossless su iPhone, senza iTunes. In streaming dal cloud o da un NAS, oppure offline. Senza pubblicità né tracciamento.">
+  <link rel="canonical" href="https://beekaudio.com/it/lettore-flac-iphone/">
+  <link rel="alternate" hreflang="en" href="https://beekaudio.com/flac-player-iphone/">
+  <link rel="alternate" hreflang="de" href="https://beekaudio.com/de/flac-player-iphone/">
+  <link rel="alternate" hreflang="fr" href="https://beekaudio.com/fr/lecteur-flac-iphone/">
+  <link rel="alternate" hreflang="it" href="https://beekaudio.com/it/lettore-flac-iphone/">
+  <link rel="alternate" hreflang="es" href="https://beekaudio.com/es/reproductor-flac-iphone/">
+  <link rel="alternate" hreflang="x-default" href="https://beekaudio.com/flac-player-iphone/">
+
+  <!-- beek Favicons & PWA -->
+  <link rel="icon" href="../../favicon.ico" sizes="any">
+  <link rel="icon" href="../../icon.svg" type="image/svg+xml">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../../favicon-16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+  <link rel="mask-icon" href="../../safari-pinned-tab.svg" color="#4A2CE6">
+  <link rel="manifest" href="../../site.webmanifest">
+  <meta name="theme-color" content="#4A2CE6">
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:site_name" content="beek">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="it_CH">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="de_CH">
+  <meta property="og:locale:alternate" content="fr_CH">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:url" content="https://beekaudio.com/it/lettore-flac-iphone/">
+  <meta property="og:title" content="Lettore FLAC per iPhone (offline e lossless) - beek">
+  <meta property="og:description" content="Riproduci FLAC e altra musica lossless su iPhone, senza iTunes. In streaming dal cloud o da un NAS, oppure offline. Senza pubblicità né tracciamento.">
+  <meta property="og:image" content="https://beekaudio.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="beek - Lettore musicale per iPhone">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Lettore FLAC per iPhone (offline e lossless) - beek">
+  <meta name="twitter:description" content="Riproduci FLAC e altra musica lossless su iPhone, senza iTunes. In streaming dal cloud o da un NAS, oppure offline. Senza pubblicità né tracciamento.">
+  <meta name="twitter:image" content="https://beekaudio.com/og-image.png">
+
+  <script>
+    document.documentElement.classList.add("js");
+    try {
+      var t = localStorage.getItem("beek-theme");
+      if (t === "dark" || t === "light") document.documentElement.dataset.theme = t;
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="../../style.css">
+  <script src="../../theme.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://beekaudio.com/it/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Lettore FLAC",
+        "item": "https://beekaudio.com/it/lettore-flac-iphone/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "inLanguage": "it",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "L’iPhone supporta il FLAC?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "iOS può riprodurre il FLAC e puoi aprire singoli file nell’app File. L’app Musica di Apple però non aggiunge i file FLAC alla sua libreria. Con beek hai una vera libreria con album, artisti, ricerca e playlist."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "I miei file FLAC vengono convertiti?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. beek riproduce i file FLAC direttamente, senza convertirli prima in un altro formato."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Funziona completamente offline?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sì, con tutta la musica che hai scaricato. Si sente anche in modalità Uso in aereo o senza campo."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quali altri formati riproduce beek?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "MP3, AAC/M4A, ALAC, OGG Vorbis, Opus, WAV e AIFF."
+        }
+      }
+    ]
+  }
+  </script>
+  <!-- Smart App Banner: beim App-Store-Start APP_ID_HIER ersetzen und Kommentar entfernen
+  <meta name="apple-itunes-app" content="app-id=APP_ID_HIER">
+  -->
+</head>
+<body>
+  <a class="skip-link" href="#main">Vai al contenuto</a>
+
+  <header>
+    <div class="container nav">
+      <a class="brand" href="../" aria-label="beek - Home">
+        <img class="brand-logo brand-logo-light" src="../../assets/beek-logo-light.svg" alt="beek" width="100" height="32">
+        <img class="brand-logo brand-logo-dark" src="../../assets/beek-logo-dark.svg" alt="" width="100" height="32" aria-hidden="true">
+      </a>
+      <nav class="nav-links" aria-label="Navigazione principale">
+        <a href="../">Panoramica</a>
+        <a href="../support">Supporto</a>
+        <a href="../privacy">Privacy</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" aria-label="Passa alla modalità scura" title="Passa alla modalità scura" aria-pressed="false" data-label-dark="Passa alla modalità scura" data-label-light="Passa alla modalità chiara">
+          <svg class="theme-icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="theme-icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2"/>
+            <path d="M12 20v2"/>
+            <path d="m4.93 4.93 1.41 1.41"/>
+            <path d="m17.66 17.66 1.41 1.41"/>
+            <path d="M2 12h2"/>
+            <path d="M20 12h2"/>
+            <path d="m6.34 17.66-1.41 1.41"/>
+            <path d="m19.07 4.93-1.41 1.41"/>
+          </svg>
+        </button>
+        <details class="lang-menu">
+          <summary class="lang-trigger" aria-label="Lingua: Italiano">
+            <svg class="lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M2 12h20"/>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+            </svg>
+            <span>IT</span>
+            <svg class="lang-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 9l6 6 6-6"/>
+            </svg>
+          </summary>
+          <nav class="lang-dropdown" aria-label="Lingua">
+            <a href="../../flac-player-iphone/" lang="en" hreflang="en"><span>English</span><span class="lang-code">EN</span></a>
+            <a href="../../de/flac-player-iphone/" lang="de" hreflang="de"><span>Deutsch</span><span class="lang-code">DE</span></a>
+            <a href="../../fr/lecteur-flac-iphone/" lang="fr" hreflang="fr"><span>Français</span><span class="lang-code">FR</span></a>
+            <a href="./" class="active" aria-current="page" lang="it" hreflang="it"><span>Italiano</span><span class="lang-code">IT</span></a>
+            <a href="../../es/reproductor-flac-iphone/" lang="es" hreflang="es"><span>Español</span><span class="lang-code">ES</span></a>
+          </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="hero hero-app">
+      <div class="hero-text">
+      <span class="hero-eyebrow">Lettore musicale per iPhone</span>
+      <h1>Lettore FLAC per iPhone: lossless e offline</h1>
+      <p>L’app Musica di Apple non accetta file FLAC. Se la tua collezione è in FLAC, dovresti prima convertirla.</p>
+      <p><strong>beek</strong> riproduce i tuoi file FLAC senza convertirli: dal cloud, da un NAS o direttamente dal tuo iPhone.</p>
+      <div class="actions">
+        <span class="release-note">Presto sull’App Store · Richiede iOS&nbsp;27</span>
+        <a class="btn btn-secondary" href="../support">Supporto &amp; FAQ</a>
+      </div>
+      </div>
+      <div class="hero-phones">
+        <img class="phone phone-back only-light" src="../../assets/screens/playlist-light.webp" alt="" width="600" height="1304" aria-hidden="true">
+        <img class="phone phone-back only-dark" src="../../assets/screens/playlist-dark.webp" alt="" width="600" height="1304" aria-hidden="true">
+        <img class="phone phone-front only-light" src="../../assets/screens/player-light.webp" alt="Player di beek con copertina, barra di avanzamento e controlli di riproduzione" width="600" height="1304">
+        <img class="phone phone-front only-dark" src="../../assets/screens/player-dark.webp" alt="Player di beek con copertina, barra di avanzamento e controlli di riproduzione" width="600" height="1304">
+      </div>
+    </section>
+
+    <section aria-labelledby="s1-heading">
+      <h2 id="s1-heading" class="section-title">La tua libreria FLAC su iPhone</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Dal cloud</h3>
+          <p>Scegli la cartella con la tua musica in Google Drive, OneDrive, Dropbox o iCloud Drive. Le sottocartelle sono incluse.</p>
+        </article>
+        <article class="card">
+          <h3>Dal tuo NAS</h3>
+          <p>Collega un NAS o un server della tua rete domestica tramite WebDAV.</p>
+        </article>
+        <article class="card">
+          <h3>Direttamente su iPhone</h3>
+          <p>Scegli una cartella che è già sul tuo iPhone. Senza cavo e senza iTunes.</p>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="s2-heading">
+      <h2 id="s2-heading" class="section-title">Offline, con lo spazio sotto controllo</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Scarica ciò che ti serve</h3>
+          <p>Tieni brani, album, cartelle o playlist sul tuo iPhone, oppure l’intera libreria.</p>
+        </article>
+        <article class="card">
+          <h3>I brani ascoltati restano</h3>
+          <p>beek può conservare i brani ascoltati per l’ascolto offline. Il limite di spazio lo decidi tu, e quelli che non ascolti da più tempo vengono rimossi per primi.</p>
+        </article>
+        <article class="card">
+          <h3>Download in Wi-Fi</h3>
+          <p>I file FLAC sono grandi. Per impostazione predefinita, beek scarica da Google Drive, OneDrive, Dropbox e da un NAS solo in Wi-Fi. Puoi disattivare l’opzione nelle impostazioni.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="landing-faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading" class="section-title">Domande frequenti</h2>
+      <div class="faq">
+        <details>
+          <summary>L’iPhone supporta il FLAC?</summary>
+          <p>iOS può riprodurre il FLAC e puoi aprire singoli file nell’app File. L’app Musica di Apple però non aggiunge i file FLAC alla sua libreria. Con beek hai una vera libreria con album, artisti, ricerca e playlist.</p>
+        </details>
+        <details>
+          <summary>I miei file FLAC vengono convertiti?</summary>
+          <p>No. beek riproduce i file FLAC direttamente, senza convertirli prima in un altro formato.</p>
+        </details>
+        <details>
+          <summary>Funziona completamente offline?</summary>
+          <p>Sì, con tutta la musica che hai scaricato. Si sente anche in modalità Uso in aereo o senza campo.</p>
+        </details>
+        <details>
+          <summary>Quali altri formati riproduce beek?</summary>
+          <p>MP3, AAC/M4A, ALAC, OGG Vorbis, Opus, WAV e AIFF.</p>
+        </details>
+      </div>
+    </section>
+
+    <section aria-labelledby="more-heading">
+      <h2 id="more-heading" class="section-title">Altri modi di usare beek</h2>
+      <div class="grid">
+        <article class="card">
+          <h3><a href="../lettore-musicale-nas-iphone/">Lettore per NAS</a></h3>
+          <p>Ascolta in streaming dal tuo server di casa.</p>
+        </article>
+        <article class="card">
+          <h3><a href="../lettore-musicale-cloud-iphone/">Lettore cloud</a></h3>
+          <p>Google Drive, OneDrive, iCloud Drive e Dropbox in un’unica libreria.</p>
+        </article>
+        <article class="card">
+          <h3><a href="../importare-playlist-iphone/">Importazione playlist</a></h3>
+          <p>Porta con te le playlist da file, testo o screenshot.</p>
+        </article>
+      </div>
+      <p class="back-home"><a href="../">Torna alla home</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-row">
+        <span>© 2026 beek · Sviluppato in Svizzera</span>
+        <div class="footer-links">
+          <a href="../support">Supporto</a>
+          <a href="../privacy">Privacy</a>
+          <a href="../terms">Termini</a>
+          <a href="../imprint">Note legali</a>
+        </div>
+      </div>
+      <nav class="footer-links footer-features" aria-label="Funzioni">
+        <a href="./" aria-current="page">Lettore FLAC</a>
+        <a href="../lettore-musicale-nas-iphone/">Lettore per NAS</a>
+        <a href="../lettore-musicale-cloud-iphone/">Lettore cloud</a>
+        <a href="../importare-playlist-iphone/">Importazione playlist</a>
+      </nav>
+      <nav class="footer-langs" aria-label="Lingua">
+        <a href="../../flac-player-iphone/" lang="en" hreflang="en">English</a>
+        <a href="../../de/flac-player-iphone/" lang="de" hreflang="de">Deutsch</a>
+        <a href="../../fr/lecteur-flac-iphone/" lang="fr" hreflang="fr">Français</a>
+        <a href="./" class="active" aria-current="page" lang="it" hreflang="it">Italiano</a>
+        <a href="../../es/reproductor-flac-iphone/" lang="es" hreflang="es">Español</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
