@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page not found - beek</title>
+  <meta name="description" content="This page does not exist.">
+  <meta name="robots" content="noindex">
+
+  <!-- beek Favicons & PWA -->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#4A2CE6">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#4A2CE6">
+
+  <script>
+    document.documentElement.classList.add("js");
+    try {
+      var t = localStorage.getItem("beek-theme");
+      if (t === "dark" || t === "light") document.documentElement.dataset.theme = t;
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/theme.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header>
+    <div class="container nav">
+      <a class="brand" href="/" aria-label="beek - Home">
+        <img class="brand-logo brand-logo-light" src="/assets/beek-logo-light.svg" alt="beek" width="100" height="32">
+        <img class="brand-logo brand-logo-dark" src="/assets/beek-logo-dark.svg" alt="" width="100" height="32" aria-hidden="true">
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="/">Overview</a>
+        <a href="/support">Support</a>
+        <a href="/privacy">Privacy</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode" aria-pressed="false" data-label-dark="Switch to dark mode" data-label-light="Switch to light mode">
+          <svg class="theme-icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="theme-icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2"/>
+            <path d="M12 20v2"/>
+            <path d="m4.93 4.93 1.41 1.41"/>
+            <path d="m17.66 17.66 1.41 1.41"/>
+            <path d="M2 12h2"/>
+            <path d="M20 12h2"/>
+            <path d="m6.34 17.66-1.41 1.41"/>
+            <path d="m19.07 4.93-1.41 1.41"/>
+          </svg>
+        </button>
+        <details class="lang-menu">
+          <summary class="lang-trigger" aria-label="Language: English">
+            <svg class="lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M2 12h20"/>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+            </svg>
+            <span>EN</span>
+            <svg class="lang-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 9l6 6 6-6"/>
+            </svg>
+          </summary>
+          <nav class="lang-dropdown" aria-label="Language">
+            <a href="/" class="active" aria-current="page" lang="en" hreflang="en"><span>English</span><span class="lang-code">EN</span></a>
+            <a href="/de/" lang="de" hreflang="de"><span>Deutsch</span><span class="lang-code">DE</span></a>
+            <a href="/fr/" lang="fr" hreflang="fr"><span>Français</span><span class="lang-code">FR</span></a>
+            <a href="/it/" lang="it" hreflang="it"><span>Italiano</span><span class="lang-code">IT</span></a>
+            <a href="/es/" lang="es" hreflang="es"><span>Español</span><span class="lang-code">ES</span></a>
+          </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <div class="not-found">
+      <svg class="hidden-track" viewBox="0 0 320 350" width="300" height="328" aria-hidden="true" focusable="false">
+        <defs>
+          <radialGradient id="ht-dark" cx="50%" cy="42%" r="75%">
+            <stop offset="0" stop-color="#2A2166"/>
+            <stop offset="1" stop-color="#0D0B1F"/>
+          </radialGradient>
+        </defs>
+        <rect class="ht-card" x="20" y="6" width="280" height="336" rx="26"/>
+        <rect x="40" y="26" width="240" height="190" rx="16" fill="url(#ht-dark)"/>
+        <g class="ht-eyes">
+          <ellipse cx="136" cy="118" rx="15" ry="18" fill="#fff"/>
+          <ellipse cx="184" cy="118" rx="15" ry="18" fill="#fff"/>
+          <g class="ht-pupils" fill="#1A1640">
+            <circle cx="136" cy="121" r="7.5"/>
+            <circle cx="184" cy="121" r="7.5"/>
+          </g>
+        </g>
+        <text class="ht-title" x="40" y="248">Hidden Track</text>
+        <text class="ht-sub" x="40" y="269">Track 404</text>
+        <path class="ht-line" d="M40 296H196q3 0 4-5t4 5 4 0H280"/>
+        <circle class="ht-knob" cx="40" cy="296" r="6"/>
+        <text class="ht-time" x="40" y="322">0:00</text>
+        <text class="ht-time" x="280" y="322" text-anchor="end">4:04</text>
+      </svg>
+      <h1>You found the hidden track.</h1>
+      <p>It’s a very quiet one. In fact, there’s nothing here at all.</p>
+      <a class="btn btn-primary" href="/">Back to the music</a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-row">
+        <span>© 2026 beek · Built in Switzerland</span>
+        <div class="footer-links">
+          <a href="/support">Support</a>
+          <a href="/privacy">Privacy Policy</a>
+          <a href="/terms">Terms</a>
+          <a href="/imprint">Imprint</a>
+        </div>
+      </div>
+      <nav class="footer-langs" aria-label="Language">
+        <a href="/" class="active" aria-current="page" lang="en" hreflang="en">English</a>
+        <a href="/de/" lang="de" hreflang="de">Deutsch</a>
+        <a href="/fr/" lang="fr" hreflang="fr">Français</a>
+        <a href="/it/" lang="it" hreflang="it">Italiano</a>
+        <a href="/es/" lang="es" hreflang="es">Español</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

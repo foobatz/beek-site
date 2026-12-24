@@ -1098,6 +1098,50 @@ footer {
   }
 }
 
+/* Error page (404.html): "hidden track" */
+.not-found {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 32px 0 56px;
+}
+
+.not-found h1 {
+  text-wrap: balance;
+  margin: 24px 0 10px;
+  font-size: 1.9rem;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.not-found p {
+  text-wrap: balance;
+  max-width: 30em;
+  margin-bottom: 26px;
+  color: var(--text-muted);
+  font-size: 1.08rem;
+}
+
+.hidden-track {
+  max-width: 100%;
+  height: auto;
+  filter: drop-shadow(0 10px 24px rgba(26, 22, 64, 0.14));
+}
+
+.ht-card { fill: var(--surface); stroke: var(--border); }
+.ht-title { fill: var(--text); font-size: 19px; font-weight: 700; }
+.ht-sub { fill: var(--text-muted); font-size: 14px; }
+.ht-time { fill: var(--text-muted); font-size: 12px; }
+.ht-line { fill: none; stroke: var(--border-strong); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.ht-knob { fill: var(--accent); animation: ht-play 14s linear infinite; }
+.ht-eyes { transform-box: fill-box; transform-origin: center; animation: ht-blink 4.6s infinite; }
+.ht-pupils { animation: ht-look 9s ease-in-out infinite; }
+
+@keyframes ht-play { to { transform: translateX(240px); } }
+@keyframes ht-blink { 0%, 93%, 100% { transform: scaleY(1); } 96% { transform: scaleY(0.06); } }
+@keyframes ht-look { 0%, 28%, 100% { transform: none; } 34%, 56% { transform: translateX(-6px); } 62%, 86% { transform: translateX(6px); } }
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
