@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Importer des playlists sur iPhone (M3U, CSV) - beek</title>
+  <meta name="description" content="Importe tes playlists sur iPhone sans les recréer : depuis des fichiers M3U, CSV et autres, du texte collé ou de simples captures d’écran.">
+  <link rel="canonical" href="https://beekaudio.com/fr/importer-playlists-iphone/">
+  <link rel="alternate" hreflang="en" href="https://beekaudio.com/import-playlists-iphone/">
+  <link rel="alternate" hreflang="de" href="https://beekaudio.com/de/playlists-importieren-iphone/">
+  <link rel="alternate" hreflang="fr" href="https://beekaudio.com/fr/importer-playlists-iphone/">
+  <link rel="alternate" hreflang="it" href="https://beekaudio.com/it/importare-playlist-iphone/">
+  <link rel="alternate" hreflang="es" href="https://beekaudio.com/es/importar-playlists-iphone/">
+  <link rel="alternate" hreflang="x-default" href="https://beekaudio.com/import-playlists-iphone/">
+
+  <!-- beek Favicons & PWA -->
+  <link rel="icon" href="../../favicon.ico" sizes="any">
+  <link rel="icon" href="../../icon.svg" type="image/svg+xml">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../../favicon-16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+  <link rel="mask-icon" href="../../safari-pinned-tab.svg" color="#4A2CE6">
+  <link rel="manifest" href="../../site.webmanifest">
+  <meta name="theme-color" content="#4A2CE6">
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:site_name" content="beek">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_CH">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="de_CH">
+  <meta property="og:locale:alternate" content="it_CH">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:url" content="https://beekaudio.com/fr/importer-playlists-iphone/">
+  <meta property="og:title" content="Importer des playlists sur iPhone (M3U, CSV) - beek">
+  <meta property="og:description" content="Importe tes playlists sur iPhone sans les recréer : depuis des fichiers M3U, CSV et autres, du texte collé ou de simples captures d’écran.">
+  <meta property="og:image" content="https://beekaudio.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="beek - Lecteur audio pour iPhone">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Importer des playlists sur iPhone (M3U, CSV) - beek">
+  <meta name="twitter:description" content="Importe tes playlists sur iPhone sans les recréer : depuis des fichiers M3U, CSV et autres, du texte collé ou de simples captures d’écran.">
+  <meta name="twitter:image" content="https://beekaudio.com/og-image.png">
+
+  <script>
+    document.documentElement.classList.add("js");
+    try {
+      var t = localStorage.getItem("beek-theme");
+      if (t === "dark" || t === "light") document.documentElement.dataset.theme = t;
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="../../style.css">
+  <script src="../../theme.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://beekaudio.com/fr/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Import de playlists",
+        "item": "https://beekaudio.com/fr/importer-playlists-iphone/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "inLanguage": "fr",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Quels formats de playlist sont pris en charge ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "M3U, M3U8, PLS, XSPF, WPL, ZPL, CSV, TSV, TXT, JSON et les bibliothèques iTunes ou Apple Music exportées en XML. Tu peux aussi utiliser des captures d’écran, des enregistrements d’écran et du texte collé."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Et si je ne peux pas exporter ma playlist ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Fais-en des captures, ou enregistre l’écran en la faisant défiler lentement. beek lit les titres directement sur ton iPhone."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "beek importe-t-il aussi la musique ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Non, seulement la playlist. beek ajoute les morceaux qui se trouvent déjà dans ta bibliothèque."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Les playlists importées fonctionnent-elles hors ligne ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui. Télécharge la playlist dans beek, et tu peux l’écouter sans connexion."
+        }
+      }
+    ]
+  }
+  </script>
+  <!-- Smart App Banner: beim App-Store-Start APP_ID_HIER ersetzen und Kommentar entfernen
+  <meta name="apple-itunes-app" content="app-id=APP_ID_HIER">
+  -->
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+
+  <header>
+    <div class="container nav">
+      <a class="brand" href="../" aria-label="beek - Accueil">
+        <img class="brand-logo brand-logo-light" src="../../assets/beek-logo-light.svg" alt="beek" width="100" height="32">
+        <img class="brand-logo brand-logo-dark" src="../../assets/beek-logo-dark.svg" alt="" width="100" height="32" aria-hidden="true">
+      </a>
+      <nav class="nav-links" aria-label="Navigation principale">
+        <a href="../">Aperçu</a>
+        <a href="../support">Support</a>
+        <a href="../privacy">Confidentialité</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" aria-label="Passer en mode sombre" title="Passer en mode sombre" aria-pressed="false" data-label-dark="Passer en mode sombre" data-label-light="Passer en mode clair">
+          <svg class="theme-icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="theme-icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2"/>
+            <path d="M12 20v2"/>
+            <path d="m4.93 4.93 1.41 1.41"/>
+            <path d="m17.66 17.66 1.41 1.41"/>
+            <path d="M2 12h2"/>
+            <path d="M20 12h2"/>
+            <path d="m6.34 17.66-1.41 1.41"/>
+            <path d="m19.07 4.93-1.41 1.41"/>
+          </svg>
+        </button>
+        <details class="lang-menu">
+          <summary class="lang-trigger" aria-label="Langue: Français">
+            <svg class="lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M2 12h20"/>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+            </svg>
+            <span>FR</span>
+            <svg class="lang-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 9l6 6 6-6"/>
+            </svg>
+          </summary>
+          <nav class="lang-dropdown" aria-label="Langue">
+            <a href="../../import-playlists-iphone/" lang="en" hreflang="en"><span>English</span><span class="lang-code">EN</span></a>
+            <a href="../../de/playlists-importieren-iphone/" lang="de" hreflang="de"><span>Deutsch</span><span class="lang-code">DE</span></a>
+            <a href="./" class="active" aria-current="page" lang="fr" hreflang="fr"><span>Français</span><span class="lang-code">FR</span></a>
+            <a href="../../it/importare-playlist-iphone/" lang="it" hreflang="it"><span>Italiano</span><span class="lang-code">IT</span></a>
+            <a href="../../es/importar-playlists-iphone/" lang="es" hreflang="es"><span>Español</span><span class="lang-code">ES</span></a>
+          </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="hero hero-app">
+      <div class="hero-text">
+      <span class="hero-eyebrow">Lecteur audio pour iPhone</span>
+      <h1>Importe tes playlists existantes sur ton iPhone</h1>
+      <p>Tu prends soin de tes playlists depuis des années. Emporte-les simplement avec toi quand tu changes d’app.</p>
+      <p><strong>beek</strong> lit tes anciennes playlists et les compare avec la musique de ta propre bibliothèque.</p>
+      <div class="actions">
+        <span class="release-note">Bientôt sur l’App Store · Nécessite iOS&nbsp;27</span>
+        <a class="btn btn-secondary" href="../support">Support &amp; FAQ</a>
+      </div>
+      </div>
+      <div class="hero-phones">
+        <img class="phone phone-back only-light" src="../../assets/screens/playlist-light.webp" alt="" width="600" height="1304" aria-hidden="true">
+        <img class="phone phone-back only-dark" src="../../assets/screens/playlist-dark.webp" alt="" width="600" height="1304" aria-hidden="true">
+        <img class="phone phone-front only-light" src="../../assets/screens/import-light.webp" alt="Importation de la playlist Summer Mix avec les titres trouvés" width="600" height="1304">
+        <img class="phone phone-front only-dark" src="../../assets/screens/import-dark.webp" alt="Importation de la playlist Summer Mix avec les titres trouvés" width="600" height="1304">
+      </div>
+    </section>
+
+    <section aria-labelledby="s1-heading">
+      <h2 id="s1-heading" class="section-title">Comment fonctionne l’import</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>1. Choisis ta playlist</h3>
+          <p>Touche «&nbsp;Importer des playlists&nbsp;» et choisis des fichiers, des captures ou un enregistrement d’écran, ou colle une liste sous forme de texte.</p>
+        </article>
+        <article class="card">
+          <h3>2. Vérifie les correspondances</h3>
+          <p>beek cherche chaque entrée dans ta bibliothèque et te montre ce qui a été trouvé. Les morceaux manquants sont aussi indiqués. Tu peux en écarter ou en choisir un autre.</p>
+        </article>
+        <article class="card">
+          <h3>3. Crée-la</h3>
+          <p>Ta playlist est prête. Plusieurs fichiers à la fois deviennent des playlists séparées.</p>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="s2-heading">
+      <h2 id="s2-heading" class="section-title">Garde ta bibliothèque en ordre</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Corrige les infos des morceaux</h3>
+          <p>Modifie le titre, l’artiste, l’album et plus encore pour un ou plusieurs morceaux à la fois.</p>
+        </article>
+        <article class="card">
+          <h3>Playlists intelligentes</h3>
+          <p>Elles se remplissent toutes seules selon tes règles.</p>
+        </article>
+        <article class="card">
+          <h3>Dossiers et sauvegarde</h3>
+          <p>Classe tes playlists dans des dossiers et sauvegarde-les dans ton propre stockage.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="landing-faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading" class="section-title">Questions fréquentes</h2>
+      <div class="faq">
+        <details>
+          <summary>Quels formats de playlist sont pris en charge&nbsp;?</summary>
+          <p>M3U, M3U8, PLS, XSPF, WPL, ZPL, CSV, TSV, TXT, JSON et les bibliothèques iTunes ou Apple Music exportées en XML. Tu peux aussi utiliser des captures d’écran, des enregistrements d’écran et du texte collé.</p>
+        </details>
+        <details>
+          <summary>Et si je ne peux pas exporter ma playlist&nbsp;?</summary>
+          <p>Fais-en des captures, ou enregistre l’écran en la faisant défiler lentement. beek lit les titres directement sur ton iPhone.</p>
+        </details>
+        <details>
+          <summary>beek importe-t-il aussi la musique&nbsp;?</summary>
+          <p>Non, seulement la playlist. beek ajoute les morceaux qui se trouvent déjà dans ta bibliothèque.</p>
+        </details>
+        <details>
+          <summary>Les playlists importées fonctionnent-elles hors ligne&nbsp;?</summary>
+          <p>Oui. Télécharge la playlist dans beek, et tu peux l’écouter sans connexion.</p>
+        </details>
+      </div>
+    </section>
+
+    <section aria-labelledby="more-heading">
+      <h2 id="more-heading" class="section-title">D’autres façons d’utiliser beek</h2>
+      <div class="grid">
+        <article class="card">
+          <h3><a href="../lecteur-flac-iphone/">Lecteur FLAC</a></h3>
+          <p>Lis tes fichiers FLAC sans les convertir, même hors ligne.</p>
+        </article>
+        <article class="card">
+          <h3><a href="../lecteur-musique-nas-iphone/">Lecteur pour NAS</a></h3>
+          <p>Écoute en streaming depuis ton propre serveur à la maison.</p>
+        </article>
+        <article class="card">
+          <h3><a href="../lecteur-musique-cloud-iphone/">Lecteur cloud</a></h3>
+          <p>Google Drive, OneDrive, iCloud Drive et Dropbox dans une seule bibliothèque.</p>
+        </article>
+      </div>
+      <p class="back-home"><a href="../">Retour à l’accueil</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-row">
+        <span>© 2026 beek · Conçu en Suisse</span>
+        <div class="footer-links">
+          <a href="../support">Support</a>
+          <a href="../privacy">Confidentialité</a>
+          <a href="../terms">Conditions</a>
+          <a href="../imprint">Mentions légales</a>
+        </div>
+      </div>
+      <nav class="footer-links footer-features" aria-label="Fonctions">
+        <a href="../lecteur-flac-iphone/">Lecteur FLAC</a>
+        <a href="../lecteur-musique-nas-iphone/">Lecteur pour NAS</a>
+        <a href="../lecteur-musique-cloud-iphone/">Lecteur cloud</a>
+        <a href="./" aria-current="page">Import de playlists</a>
+      </nav>
+      <nav class="footer-langs" aria-label="Langue">
+        <a href="../../import-playlists-iphone/" lang="en" hreflang="en">English</a>
+        <a href="../../de/playlists-importieren-iphone/" lang="de" hreflang="de">Deutsch</a>
+        <a href="./" class="active" aria-current="page" lang="fr" hreflang="fr">Français</a>
+        <a href="../../it/importare-playlist-iphone/" lang="it" hreflang="it">Italiano</a>
+        <a href="../../es/importar-playlists-iphone/" lang="es" hreflang="es">Español</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
