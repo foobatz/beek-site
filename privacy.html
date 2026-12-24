@@ -149,7 +149,7 @@
         <li><strong>Google Sign-In SDK:</strong> for signing in, beek uses Google’s official software component (GoogleSignIn). According to Google, it may collect your name, email address, phone number, user ID, device ID, approximate location, usage data and other data. Google uses this data for the sign-in and, in part, for its own analytics. beek does not pass your music files or track information to this SDK. Google’s <a href="https://policies.google.com/privacy">Privacy Policy</a> applies.</li>
         <li><strong>On-device processing only:</strong> all communication occurs directly between your iOS device and Google's official APIs over HTTPS. We do not operate any intermediary or backend servers.</li>
         <li><strong>Local storage &amp; security:</strong> OAuth access and refresh tokens are stored securely in the iOS Keychain on your device. Downloaded audio files and cached metadata are stored exclusively in the app's local sandboxed storage.</li>
-        <li><strong>No third-party sharing &amp; no AI training:</strong> we never sell, rent or transfer Google user data, or any metadata derived from Google Drive files, to third parties, advertisers or data brokers. We do not use Google user data to develop, improve or train generalized AI or machine learning models.</li>
+        <li><strong>No third-party sharing &amp; no AI training:</strong> we never sell, rent or transfer Google user data, or any metadata derived from Google Drive files, to third parties, advertisers or data brokers. The only exception is a backup you request yourself: if you choose a storage location outside Google Drive for it, the backup, including track information and folder names from Google Drive, is saved there with your consent (see section 8). We do not use Google user data to develop, improve or train generalized AI or machine learning models.</li>
         <li><strong>Retention &amp; revocation:</strong> signing out in the app deletes the OAuth tokens stored on your device; your library index, playlists and downloaded offline files remain on your device so you can sign back in later. Removing a source in the app deletes its tracks from the index. Signing out does not automatically revoke permissions in your Google account. To revoke access, visit <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Uninstalling the app deletes its local database and files, though iOS Keychain entries (such as OAuth tokens) can persist after deletion; we recommend signing out or removing sources in the app before uninstalling.</li>
       </ul>
 
@@ -205,6 +205,7 @@
         If you ask for it, the app saves a backup to a storage location you choose: locally (a NAS or a folder in the Files app, including iCloud Drive) or in your own cloud storage (Google Drive, Microsoft OneDrive or Dropbox).
         It contains your playlists, smart playlists, favorites, playback statistics, track information edited in the app, your list of sources (name, provider, and for a NAS the server address and user name) without passwords or tokens, items excluded from shuffle, settings including equalizer, saved radio stations, and groups marked as “not a duplicate”.
         The backup is stored exclusively in your own storage.
+        If your music is in Google Drive, the backup and the optional playlist files (M3U8) also contain information from there: titles, artists, file IDs, and folder and file names. If you choose Microsoft OneDrive, Dropbox or a folder in the Files app as the storage location, the app asks for your consent before saving this information there for the first time. It is transferred solely to provide the backup, directly from your iPhone to your own storage.
       </p>
 
       <h2>9. Internet radio (optional)</h2>
@@ -224,7 +225,7 @@
 
       <h2>12. No sharing, no tracking</h2>
       <p>
-        beek contains no advertising and no tracking tools, runs no analytics of its own and does not share your music library with third parties. The Google Sign-In SDK described in section 3 sends data to Google.
+        beek contains no advertising and no tracking tools, runs no analytics of its own and does not share your music library with third parties. A backup goes only to the storage you choose yourself (see section 8). The Google Sign-In SDK described in section 3 sends data to Google.
         Besides the storage sources you choose yourself, beek only connects to Radio Browser and radio stations if you use the optional radio feature, and to Apple's speech recognition if you use voice commands.
       </p>
 

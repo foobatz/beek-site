@@ -149,7 +149,7 @@
         <li><strong>Google-Anmelde-SDK:</strong> für die Anmeldung nutzt beek die offizielle Software-Komponente von Google (GoogleSignIn). Laut Google kann sie Name, E-Mail-Adresse, Telefonnummer, Benutzer-ID, Geräte-ID, ungefähren Standort, Nutzungsdaten und weitere Daten erfassen. Google verwendet diese Daten für die Anmeldung und teilweise für eigene Analysen. beek übergibt diesem SDK weder deine Musikdateien noch Titelinformationen. Es gilt die <a href="https://policies.google.com/privacy?hl=de">Datenschutzerklärung von Google</a>.</li>
         <li><strong>Reine Verarbeitung auf dem Gerät:</strong> sämtliche Kommunikation erfolgt direkt zwischen deinem iOS-Gerät und den offiziellen Google-APIs über HTTPS. Wir betreiben keine Zwischen- oder Backend-Server.</li>
         <li><strong>Lokale Speicherung &amp; Sicherheit:</strong> OAuth-Zugriffs- und Refresh-Tokens werden sicher im Schlüsselbund (Keychain) deines iOS-Geräts gespeichert. Heruntergeladene Audiodateien und zwischengespeicherte Metadaten liegen ausschliesslich im lokalen, abgeschotteten App-Speicher.</li>
-        <li><strong>Keine Weitergabe &amp; kein KI-Training:</strong> wir verkaufen, vermieten oder übertragen Google-Nutzerdaten, einschliesslich aus Google-Drive-Dateien ausgelesener Metadaten, niemals an Dritte, Werbenetzwerke oder Datenbroker. Google-Nutzerdaten werden nicht zum Entwickeln, Verbessern oder Trainieren von KI- oder Machine-Learning-Modellen verwendet.</li>
+        <li><strong>Keine Weitergabe &amp; kein KI-Training:</strong> wir verkaufen, vermieten oder übertragen Google-Nutzerdaten, einschliesslich aus Google-Drive-Dateien ausgelesener Metadaten, niemals an Dritte, Werbenetzwerke oder Datenbroker. Einzige Ausnahme ist eine Sicherung, die du selbst auslöst: Wählst du dafür einen Speicherort ausserhalb von Google Drive, wird die Sicherung samt Titelinformationen und Ordnernamen aus Google Drive mit deiner Einwilligung dort gespeichert (siehe Abschnitt 8). Google-Nutzerdaten werden nicht zum Entwickeln, Verbessern oder Trainieren von KI- oder Machine-Learning-Modellen verwendet.</li>
         <li><strong>Speicherdauer &amp; Widerruf:</strong> beim Abmelden in der App werden die auf deinem Gerät gespeicherten OAuth-Tokens gelöscht; dein Bibliotheks-Index, deine Playlists und heruntergeladene Offline-Dateien bleiben für eine spätere erneute Anmeldung erhalten. Über „Quelle entfernen“ werden die Titel dieser Quelle aus dem Index gelöscht. Das Abmelden in der App widerruft die Berechtigung in deinem Google-Konto nicht automatisch. Den Zugriff widerrufst du direkt unter <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Beim Deinstallieren der App werden die lokale Datenbank und Dateien entfernt; Schlüsselbund-Einträge (wie OAuth-Tokens) können unter iOS jedoch nach dem Löschen der App bestehen bleiben. Wir empfehlen daher, dich vor der Deinstallation in der App abzumelden bzw. Quellen zu entfernen.</li>
       </ul>
 
@@ -205,6 +205,7 @@
         Auf Wunsch speichert die App eine Sicherungskopie an einem Speicherort deiner Wahl: lokal (auf einem NAS oder in einem Ordner in der Dateien-App, einschliesslich iCloud Drive) oder in deinem eigenen Cloud-Speicher (Google Drive, Microsoft OneDrive oder Dropbox).
         Sie enthält deine Playlists, intelligente Playlists, Favoriten, Wiedergabestatistik, in der App geänderte Titelinformationen, deine Quellenliste (Name, Anbieter, bei einem NAS Server-Adresse und Benutzername) ohne Passwörter oder Tokens, vom Zufall Ausgeschlossenes, Einstellungen inkl. Equalizer, gespeicherte Radiosender sowie als „kein Duplikat“ markierte Gruppen.
         Die Sicherung liegt ausschliesslich in deinem eigenen Speicher.
+        Liegt deine Musik in Google Drive, enthalten die Sicherung und die optionalen Playlist-Dateien (M3U8) auch Angaben von dort: Titel, Interpreten, Datei-IDs sowie Ordner- und Dateinamen. Wählst du Microsoft OneDrive, Dropbox oder einen Ordner in der Dateien-App als Speicherort, fragt die App nach deiner Einwilligung, bevor sie diese Angaben zum ersten Mal dort speichert. Sie werden nur für die Sicherung übertragen, direkt von deinem iPhone in deinen eigenen Speicher.
       </p>
 
       <h2>9. Internetradio (optional)</h2>
@@ -224,7 +225,7 @@
 
       <h2>12. Keine Weitergabe, kein Tracking</h2>
       <p>
-        beek enthält keine Werbung und keine Tracking-Werkzeuge, führt keine eigenen Analysen durch und gibt deine Musikbibliothek nicht an Dritte weiter. Das in Abschnitt 3 beschriebene Google-Anmelde-SDK sendet Daten an Google.
+        beek enthält keine Werbung und keine Tracking-Werkzeuge, führt keine eigenen Analysen durch und gibt deine Musikbibliothek nicht an Dritte weiter. Eine Sicherung geht nur an den Speicher, den du selbst wählst (siehe Abschnitt 8). Das in Abschnitt 3 beschriebene Google-Anmelde-SDK sendet Daten an Google.
         Neben den von dir gewählten Speicherquellen verbindet sich beek nur dann mit Radio Browser und Radiosendern, wenn du die optionale Radio-Funktion nutzt, sowie mit der Apple-Spracherkennung, wenn du Sprachbefehle verwendest.
       </p>
 

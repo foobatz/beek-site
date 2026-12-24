@@ -149,7 +149,7 @@
         <li><strong>SDK Google Sign-In:</strong> per l’accesso, beek utilizza il componente software ufficiale di Google (GoogleSignIn). Secondo Google, può raccogliere nome, indirizzo e-mail, numero di telefono, ID utente, ID dispositivo, posizione approssimativa, dati di utilizzo e altri dati. Google usa questi dati per l’accesso e, in parte, per le proprie analisi. beek non trasmette a questo SDK né i tuoi file musicali né le informazioni sui brani. Si applicano le <a href="https://policies.google.com/privacy?hl=it">norme sulla privacy di Google</a>.</li>
         <li><strong>Elaborazione solo sul dispositivo:</strong> tutta la comunicazione avviene direttamente tra il tuo dispositivo iOS e le API ufficiali di Google tramite HTTPS. Non gestiamo alcun server intermedio o backend.</li>
         <li><strong>Archiviazione locale e sicurezza:</strong> i token OAuth di accesso e aggiornamento sono salvati in modo sicuro nel Portachiavi (Keychain) di iOS sul tuo dispositivo. I file audio scaricati e i metadati memorizzati nella cache risiedono esclusivamente nello spazio di archiviazione locale isolato dell’app.</li>
-        <li><strong>Nessuna condivisione con terzi e nessun addestramento IA:</strong> non vendiamo, noleggiamo né trasferiamo mai i dati degli utenti Google, né alcun metadato ricavato dai file di Google Drive, a terze parti, inserzionisti o broker di dati. Non utilizziamo i dati degli utenti Google per sviluppare, migliorare o addestrare modelli generalizzati di IA o machine learning.</li>
+        <li><strong>Nessuna condivisione con terzi e nessun addestramento IA:</strong> non vendiamo, noleggiamo né trasferiamo mai i dati degli utenti Google, né alcun metadato ricavato dai file di Google Drive, a terze parti, inserzionisti o broker di dati. L’unica eccezione è un backup richiesto da te: se scegli per esso una posizione al di fuori di Google Drive, il backup, comprese le informazioni sui brani e i nomi delle cartelle provenienti da Google Drive, viene salvato lì con il tuo consenso (vedi sezione 8). Non utilizziamo i dati degli utenti Google per sviluppare, migliorare o addestrare modelli generalizzati di IA o machine learning.</li>
         <li><strong>Conservazione e revoca:</strong> la disconnessione nell’app elimina i token OAuth memorizzati sul dispositivo; l’indice della libreria, le playlist e i file offline scaricati rimangono sul dispositivo per consentirti di accedere nuovamente in seguito. La rimozione di una fonte nell’app elimina i relativi brani dall’indice. La disconnessione non revoca automaticamente le autorizzazioni nel tuo account Google. Per revocare l’accesso, visita <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. La disinstallazione dell’app rimuove il database locale e i file, ma le voci del Portachiavi iOS (come i token OAuth) possono persistere dopo l’eliminazione; ti consigliamo di disconnetterti o rimuovere le fonti nell’app prima di disinstallarla.</li>
       </ul>
 
@@ -205,6 +205,7 @@
         Se lo richiedi, l’app salva un backup nella posizione che scegli: in locale (su un NAS o in una cartella dell’app File, incluso iCloud Drive) o nel tuo spazio cloud (Google Drive, Microsoft OneDrive o Dropbox).
         Il backup contiene le tue playlist, playlist smart, preferiti, statistiche di riproduzione, informazioni dei brani modificate nell’app, l’elenco delle fonti (nome, fornitore e, per un NAS, indirizzo del server e nome utente) senza password né token, gli elementi esclusi dalla riproduzione casuale, le impostazioni incluso l’equalizzatore, le stazioni radio salvate e i gruppi contrassegnati come «non è un duplicato».
         Il backup viene archiviato esclusivamente nel tuo spazio di archiviazione.
+        Se la tua musica si trova in Google Drive, il backup e i file di playlist opzionali (M3U8) contengono anche informazioni provenienti da lì: titoli, artisti, ID dei file e nomi di cartelle e file. Se scegli Microsoft OneDrive, Dropbox o una cartella dell’app File come posizione, l’app chiede il tuo consenso prima di salvarvi queste informazioni per la prima volta. Vengono trasferite solo per il backup, direttamente dal tuo iPhone al tuo spazio di archiviazione.
       </p>
 
       <h2>9. Radio Internet (opzionale)</h2>
@@ -224,7 +225,7 @@
 
       <h2>12. Nessuna condivisione, nessun tracciamento</h2>
       <p>
-        beek non contiene pubblicità né strumenti di tracciamento, non esegue analisi proprie e non condivide la tua libreria musicale con terze parti. L’SDK Google Sign-In descritto nella sezione 3 invia dati a Google.
+        beek non contiene pubblicità né strumenti di tracciamento, non esegue analisi proprie e non condivide la tua libreria musicale con terze parti. Un backup viene inviato solo allo spazio di archiviazione che scegli tu (vedi sezione 8). L’SDK Google Sign-In descritto nella sezione 3 invia dati a Google.
         Oltre alle fonti di archiviazione che scegli tu stesso, beek si connette solo a Radio Browser e alle stazioni radio se utilizzi la funzione radio opzionale, e al riconoscimento vocale di Apple se utilizzi i comandi vocali.
       </p>
 
