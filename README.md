@@ -21,3 +21,5 @@ Zusätzlich weiterhin unter https://foobatz.github.io/beek-site/ (GitHub Pages).
 - Inhalte und Datenschutzerklärung müssen in allen fünf Sprachfassungen (EN, DE, FR, IT, ES) synchron gehalten werden; auf Deutsch gilt durchgängig Schweizer Rechtschreibung (`ss`).
 - Layouts und CSS folgen dem **Mobile-First-Ansatz** (`@media (min-width: ...)`).
 - Links und Asset-Pfade (auch in `site.webmanifest`) immer relativ halten und ohne `.html` schreiben (`support`, Startseite `./`, `../style.css`, `../icon.svg`), damit die Seite auch unter `/beek-site/` auf GitHub Pages funktioniert. Nur `canonical`, `hreflang` und Open-Graph-URLs bleiben absolut (`https://beekaudio.com/...`).
+- Strukturierte Daten (JSON-LD) stehen im `<head>` der Startseiten (App) und der Support-Seiten (FAQ). Wer eine FAQ-Antwort ändert, passt den Text dort in derselben Sprache mit an. Preis oder Abo (`offers`) bewusst nicht angeben.
+- Smart App Banner: im `<head>` auskommentiert vorbereitet, beim App-Store-Start in allen Seiten `APP_ID_HIER` ersetzen und den Kommentar entfernen.
