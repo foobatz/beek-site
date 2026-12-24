@@ -10,6 +10,17 @@ Zusätzlich weiterhin unter https://foobatz.github.io/beek-site/ (GitHub Pages).
 | Datenschutz | `privacy.html` (`/privacy`) | `de/privacy.html` (`/de/privacy`) | `fr/privacy.html` (`/fr/privacy`) | `it/privacy.html` (`/it/privacy`) | `es/privacy.html` (`/es/privacy`) |
 | Impressum | `imprint.html` (`/imprint`) | `de/imprint.html` (`/de/imprint`) | `fr/imprint.html` (`/fr/imprint`) | `it/imprint.html` (`/it/imprint`) | `es/imprint.html` (`/es/imprint`) |
 
+Landingpages für die Google-Suche (vorerst nur EN und DE, FR/IT/ES folgen; `hreflang` nur für vorhandene Sprachen):
+
+| Thema | Englisch | Deutsch |
+|---|---|---|
+| FLAC | `/flac-player-iphone/` | `/de/flac-player-iphone/` |
+| NAS | `/nas-music-player-iphone/` | `/de/nas-musikplayer-iphone/` |
+| Cloud | `/cloud-music-player-iphone/` | `/de/cloud-musikplayer-iphone/` |
+| Playlist-Import | `/import-playlists-iphone/` | `/de/playlists-importieren-iphone/` |
+
+Neue Seiten immer auch in `sitemap.xml` eintragen.
+
 ## Weiterleitungen & Assets
 
 - `datenschutz/` leitet auf `/de/privacy` weiter, damit alte Links (z. B. im Google-Zustimmungsbildschirm) funktionieren. Auf Cloudflare übernimmt das `_redirects`.
