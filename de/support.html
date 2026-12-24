@@ -52,6 +52,98 @@
   </script>
   <link rel="stylesheet" href="../style.css">
   <script src="../theme.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "inLanguage": "de",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Ist in beek Musik enthalten?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nein. beek spielt deine eigenen Musikdateien ab. Mit Probetracks kannst du die App vorher ausprobieren."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Welches iPhone brauche ich?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Jedes iPhone mit iOS 27 oder neuer."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Wie füge ich meine Musik hinzu?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Beim ersten Öffnen von beek wählst du aus, wo deine Musik liegt: Google Drive, OneDrive, Dropbox, iCloud Drive, auf diesem iPhone oder auf einem NAS. Danach wählst du den Ordner mit deiner Musik aus. Weitere Quellen kannst du später jederzeit in den Einstellungen hinzufügen."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Welches NAS funktioniert mit beek?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "beek verbindet sich über WebDAV. Das bieten viele NAS, zum Beispiel von Synology und QNAP."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Welche Audioformate werden unterstützt?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "MP3, AAC/M4A, ALAC, FLAC, OGG Vorbis, Opus, WAV und AIFF."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Wie funktioniert die Offline-Wiedergabe?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Lade Titel, Alben oder Playlists in beek herunter. Heruntergeladene Musik läuft auch im Flugmodus oder ohne Empfang weiter."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Welche Playlists und Favoriten kann ich importieren?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Screenshots und Bildschirmaufnahmen: ganz ohne Export. Mache Screenshots einer Playlist in einer anderen App oder nimm den Bildschirm auf, während du langsam durch die Playlist scrollst. beek liest die Titel direkt auf deinem iPhone. Dateien: M3U, M3U8, PLS, XSPF, WPL, ZPL, CSV, TSV, TXT, JSON sowie als XML exportierte Mediatheken aus iTunes oder Apple Music. Du kannst mehrere Dateien auf einmal importieren. Text: Füge eine Liste mit einem Titel pro Zeile ein, zum Beispiel «Interpret - Titel». Favoriten: Übernimm deine Lieblingssongs aus einer anderen App auf denselben Wegen. beek fügt sie deinen Favoriten hinzu, bestehende bleiben erhalten. beek gleicht die Einträge mit der Musik in deiner Bibliothek ab. Hinzugefügt werden also nur Titel, die du bereits hast. Bei einer einzelnen Playlist kannst du die Treffer vor dem Sichern prüfen."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Wie sichere oder stelle ich meine Playlists wieder her?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Öffne in den Einstellungen den Bereich Backup & Wiederherstellen und wähle den Speicherort: Google Drive, Microsoft OneDrive, Dropbox, ein NAS oder einen Ordner in der Dateien-App (einschliesslich iCloud Drive). Die Sicherung enthält deine Playlists, die Liste deiner Quellen (ohne Passwörter) und deine Einstellungen."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Verändert beek meine Musikdateien?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Standardmässig nicht: Deine Änderungen bleiben in beek. Bei MP3-Dateien auf deinem iPhone, in iCloud Drive oder auf einem NAS kannst du sie auf Wunsch auch in die Dateien schreiben lassen."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Wie kann ich den Zugriff auf Google Drive, OneDrive oder Dropbox widerrufen?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Entferne die Quelle in beek oder widerrufe den Zugriff jederzeit direkt in deinem Konto: bei Google unter myaccount.google.com/permissions, bei Microsoft unter account.live.com/consent/Manage, bei Dropbox unter dropbox.com/account/connected_apps."
+        }
+      }
+    ]
+  }
+  </script>
+  <!-- Smart App Banner: beim App-Store-Start APP_ID_HIER ersetzen und Kommentar entfernen
+  <meta name="apple-itunes-app" content="app-id=APP_ID_HIER">
+  -->
 </head>
 <body>
   <a class="skip-link" href="#main">Zum Inhalt springen</a>
@@ -139,7 +231,7 @@
           </details>
           <details>
             <summary>Welches NAS funktioniert mit beek?</summary>
-            <p>Jedes NAS und jeder Server in deinem Heimnetzwerk mit WebDAV.</p>
+            <p>beek verbindet sich über WebDAV. Das bieten viele NAS, zum Beispiel von Synology und QNAP.</p>
           </details>
         </div>
       </div>
@@ -200,6 +292,12 @@
           <a href="imprint">Impressum</a>
         </div>
       </div>
+      <nav class="footer-links footer-features" aria-label="Funktionen">
+        <a href="flac-player-iphone/">FLAC-Player</a>
+        <a href="nas-musikplayer-iphone/">NAS-Musikplayer</a>
+        <a href="cloud-musikplayer-iphone/">Cloud-Musikplayer</a>
+        <a href="playlists-importieren-iphone/">Playlist-Import</a>
+      </nav>
       <nav class="footer-langs" aria-label="Sprache">
         <a href="../support" lang="en" hreflang="en">English</a>
         <a href="support" class="active" aria-current="page" lang="de" hreflang="de">Deutsch</a>

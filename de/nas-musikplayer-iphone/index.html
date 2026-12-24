@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NAS Musikplayer für iPhone - Stream &amp; Offline - beek</title>
+  <meta name="description" content="Streame deine Musiksammlung vom eigenen NAS aufs iPhone und lade Titel für unterwegs herunter. Direkt verbunden, ohne Werbung und ohne Tracking.">
+  <link rel="canonical" href="https://beekaudio.com/de/nas-musikplayer-iphone/">
+  <link rel="alternate" hreflang="en" href="https://beekaudio.com/nas-music-player-iphone/">
+  <link rel="alternate" hreflang="de" href="https://beekaudio.com/de/nas-musikplayer-iphone/">
+  <link rel="alternate" hreflang="x-default" href="https://beekaudio.com/nas-music-player-iphone/">
+
+  <!-- beek Favicons & PWA -->
+  <link rel="icon" href="../../favicon.ico" sizes="any">
+  <link rel="icon" href="../../icon.svg" type="image/svg+xml">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../../favicon-16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+  <link rel="mask-icon" href="../../safari-pinned-tab.svg" color="#4A2CE6">
+  <link rel="manifest" href="../../site.webmanifest">
+  <meta name="theme-color" content="#4A2CE6">
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:site_name" content="beek">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_CH">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="fr_CH">
+  <meta property="og:locale:alternate" content="it_CH">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:url" content="https://beekaudio.com/de/nas-musikplayer-iphone/">
+  <meta property="og:title" content="NAS Musikplayer für iPhone - Stream &amp; Offline - beek">
+  <meta property="og:description" content="Streame deine Musiksammlung vom eigenen NAS aufs iPhone und lade Titel für unterwegs herunter. Direkt verbunden, ohne Werbung und ohne Tracking.">
+  <meta property="og:image" content="https://beekaudio.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="beek - Musik-Player für das iPhone">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="NAS Musikplayer für iPhone - Stream &amp; Offline - beek">
+  <meta name="twitter:description" content="Streame deine Musiksammlung vom eigenen NAS aufs iPhone und lade Titel für unterwegs herunter. Direkt verbunden, ohne Werbung und ohne Tracking.">
+  <meta name="twitter:image" content="https://beekaudio.com/og-image.png">
+
+  <script>
+    document.documentElement.classList.add("js");
+    try {
+      var t = localStorage.getItem("beek-theme");
+      if (t === "dark" || t === "light") document.documentElement.dataset.theme = t;
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="../../style.css">
+  <script src="../../theme.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Startseite",
+        "item": "https://beekaudio.com/de/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "NAS-Musikplayer",
+        "item": "https://beekaudio.com/de/nas-musikplayer-iphone/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "inLanguage": "de",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Brauche ich eine Server-Software wie Plex?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nein. Es genügt, auf deinem NAS WebDAV einzuschalten."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Kann ich Titel vom NAS offline speichern?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ja. Lade Titel, Alben, Ordner oder Playlists in beek herunter. Sie spielen auch, wenn dein NAS nicht erreichbar ist."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Bleibt meine Musik privat?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "beek verbindet sich direkt mit deinem NAS. Es gibt keinen Server von beek dazwischen. Deine Bibliothek liegt auf deinem iPhone, dein Passwort im Schlüsselbund des iPhones."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Kann ich mein NAS mit einem Cloud-Dienst kombinieren?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ja. Mehrere Quellen erscheinen zusammen in einer Bibliothek."
+        }
+      }
+    ]
+  }
+  </script>
+  <!-- Smart App Banner: beim App-Store-Start APP_ID_HIER ersetzen und Kommentar entfernen
+  <meta name="apple-itunes-app" content="app-id=APP_ID_HIER">
+  -->
+</head>
+<body>
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+  <header>
+    <div class="container nav">
+      <a class="brand" href="../" aria-label="beek - Startseite">
+        <img class="brand-logo brand-logo-light" src="../../assets/beek-logo-light.svg" alt="beek" width="100" height="32">
+        <img class="brand-logo brand-logo-dark" src="../../assets/beek-logo-dark.svg" alt="" width="100" height="32" aria-hidden="true">
+      </a>
+      <nav class="nav-links" aria-label="Hauptnavigation">
+        <a href="../">Übersicht</a>
+        <a href="../support">Support</a>
+        <a href="../privacy">Datenschutz</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" aria-label="Zum dunklen Modus wechseln" title="Zum dunklen Modus wechseln" aria-pressed="false" data-label-dark="Zum dunklen Modus wechseln" data-label-light="Zum hellen Modus wechseln">
+          <svg class="theme-icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="theme-icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2"/>
+            <path d="M12 20v2"/>
+            <path d="m4.93 4.93 1.41 1.41"/>
+            <path d="m17.66 17.66 1.41 1.41"/>
+            <path d="M2 12h2"/>
+            <path d="M20 12h2"/>
+            <path d="m6.34 17.66-1.41 1.41"/>
+            <path d="m19.07 4.93-1.41 1.41"/>
+          </svg>
+        </button>
+        <details class="lang-menu">
+          <summary class="lang-trigger" aria-label="Sprache: Deutsch">
+            <svg class="lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M2 12h20"/>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+            </svg>
+            <span>DE</span>
+            <svg class="lang-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 9l6 6 6-6"/>
+            </svg>
+          </summary>
+          <nav class="lang-dropdown" aria-label="Sprache">
+            <a href="../../nas-music-player-iphone/" lang="en" hreflang="en"><span>English</span><span class="lang-code">EN</span></a>
+            <a href="./" class="active" aria-current="page" lang="de" hreflang="de"><span>Deutsch</span><span class="lang-code">DE</span></a>
+            <a href="../../fr/" lang="fr" hreflang="fr"><span>Français</span><span class="lang-code">FR</span></a>
+            <a href="../../it/" lang="it" hreflang="it"><span>Italiano</span><span class="lang-code">IT</span></a>
+            <a href="../../es/" lang="es" hreflang="es"><span>Español</span><span class="lang-code">ES</span></a>
+          </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="hero hero-app">
+      <div class="hero-text">
+      <span class="hero-eyebrow">Musik-Player für das iPhone</span>
+      <h1>Musik vom eigenen NAS aufs iPhone streamen und offline hören</h1>
+      <p>Deine Musik liegt schon auf deinem eigenen Server, und dort kann sie bleiben.</p>
+      <p><strong>beek</strong> verbindet dein iPhone direkt mit deinem NAS und macht aus deinen Ordnern eine Bibliothek mit Alben, Interpreten, Suche und Playlists.</p>
+      <div class="actions">
+        <span class="release-note">Bald im App Store · Benötigt iOS&nbsp;27</span>
+        <a class="btn btn-secondary" href="../support">Support &amp; FAQ</a>
+      </div>
+      </div>
+      <div class="hero-phones">
+        <img class="phone phone-back only-light" src="../../assets/screens/player-light-de.webp" alt="" width="600" height="1304" aria-hidden="true">
+        <img class="phone phone-back only-dark" src="../../assets/screens/player-dark-de.webp" alt="" width="600" height="1304" aria-hidden="true">
+        <img class="phone phone-front only-light" src="../../assets/screens/library-light-de.webp" alt="beek-Bibliothek mit zuletzt hinzugefügten Alben und Listen" width="600" height="1304">
+        <img class="phone phone-front only-dark" src="../../assets/screens/library-dark-de.webp" alt="beek-Bibliothek mit zuletzt hinzugefügten Alben und Listen" width="600" height="1304">
+      </div>
+    </section>
+
+    <section aria-labelledby="s1-heading">
+      <h2 id="s1-heading" class="section-title">Verbindung und Kompatibilität</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>WebDAV</h3>
+          <p>beek verbindet sich über WebDAV. Das bieten viele NAS, zum Beispiel von Synology und QNAP.</p>
+        </article>
+        <article class="card">
+          <h3>Schnell eingerichtet</h3>
+          <p>Schalte WebDAV auf dem NAS ein, gib in beek Adresse, Benutzername und Passwort ein und wähle deinen Musikordner.</p>
+        </article>
+        <article class="card">
+          <h3>Zu Hause und unterwegs</h3>
+          <p>Zu Hause reicht dein WLAN. Unterwegs muss dein NAS über HTTPS mit einem gültigen Zertifikat erreichbar sein.</p>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="s2-heading">
+      <h2 id="s2-heading" class="section-title">Musik ohne Verbindung</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Lade deine Auswahl</h3>
+          <p>Speichere Titel, Alben, Ordner oder Playlists für Flug und Zugfahrt.</p>
+        </article>
+        <article class="card">
+          <h3>Alles offline behalten</h3>
+          <p>Mit genug Platz auf dem iPhone behältst du deine ganze Bibliothek offline.</p>
+        </article>
+        <article class="card">
+          <h3>Gespieltes bleibt da</h3>
+          <p>beek kann gespielte Titel auf dem iPhone behalten, bis zum Speicherlimit, das du festlegst.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="landing-faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading" class="section-title">Häufige Fragen</h2>
+      <div class="faq">
+        <details>
+          <summary>Brauche ich eine Server-Software wie Plex?</summary>
+          <p>Nein. Es genügt, auf deinem NAS WebDAV einzuschalten.</p>
+        </details>
+        <details>
+          <summary>Kann ich Titel vom NAS offline speichern?</summary>
+          <p>Ja. Lade Titel, Alben, Ordner oder Playlists in beek herunter. Sie spielen auch, wenn dein NAS nicht erreichbar ist.</p>
+        </details>
+        <details>
+          <summary>Bleibt meine Musik privat?</summary>
+          <p>beek verbindet sich direkt mit deinem NAS. Es gibt keinen Server von beek dazwischen. Deine Bibliothek liegt auf deinem iPhone, dein Passwort im Schlüsselbund des iPhones.</p>
+        </details>
+        <details>
+          <summary>Kann ich mein NAS mit einem Cloud-Dienst kombinieren?</summary>
+          <p>Ja. Mehrere Quellen erscheinen zusammen in einer Bibliothek.</p>
+        </details>
+      </div>
+    </section>
+
+    <section aria-labelledby="more-heading">
+      <h2 id="more-heading" class="section-title">Weitere Einsatzbereiche</h2>
+      <div class="grid">
+        <article class="card">
+          <h3><a href="../flac-player-iphone/">FLAC-Player</a></h3>
+          <p>Spiele FLAC-Dateien ohne Umwandeln ab, auch offline.</p>
+        </article>
+        <article class="card">
+          <h3><a href="../cloud-musikplayer-iphone/">Cloud-Musikplayer</a></h3>
+          <p>Google Drive, OneDrive, iCloud Drive und Dropbox in einer Bibliothek.</p>
+        </article>
+        <article class="card">
+          <h3><a href="../playlists-importieren-iphone/">Playlist-Import</a></h3>
+          <p>Nimm deine Playlists aus Dateien, Text oder Screenshots mit.</p>
+        </article>
+      </div>
+      <p class="back-home"><a href="../">Zurück zur Startseite</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-row">
+        <span>© 2026 beek · Entwickelt in der Schweiz</span>
+        <div class="footer-links">
+          <a href="../support">Support</a>
+          <a href="../privacy">Datenschutz</a>
+          <a href="../terms">Nutzungsbedingungen</a>
+          <a href="../imprint">Impressum</a>
+        </div>
+      </div>
+      <nav class="footer-links footer-features" aria-label="Funktionen">
+        <a href="../flac-player-iphone/">FLAC-Player</a>
+        <a href="./" aria-current="page">NAS-Musikplayer</a>
+        <a href="../cloud-musikplayer-iphone/">Cloud-Musikplayer</a>
+        <a href="../playlists-importieren-iphone/">Playlist-Import</a>
+      </nav>
+      <nav class="footer-langs" aria-label="Sprache">
+        <a href="../../nas-music-player-iphone/" lang="en" hreflang="en">English</a>
+        <a href="./" class="active" aria-current="page" lang="de" hreflang="de">Deutsch</a>
+        <a href="../../fr/" lang="fr" hreflang="fr">Français</a>
+        <a href="../../it/" lang="it" hreflang="it">Italiano</a>
+        <a href="../../es/" lang="es" hreflang="es">Español</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

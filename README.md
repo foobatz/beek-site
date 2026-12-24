@@ -10,6 +10,17 @@ Zusätzlich weiterhin unter https://foobatz.github.io/beek-site/ (GitHub Pages).
 | Datenschutz | `privacy.html` (`/privacy`) | `de/privacy.html` (`/de/privacy`) | `fr/privacy.html` (`/fr/privacy`) | `it/privacy.html` (`/it/privacy`) | `es/privacy.html` (`/es/privacy`) |
 | Impressum | `imprint.html` (`/imprint`) | `de/imprint.html` (`/de/imprint`) | `fr/imprint.html` (`/fr/imprint`) | `it/imprint.html` (`/it/imprint`) | `es/imprint.html` (`/es/imprint`) |
 
+Landingpages für die Google-Suche (vorerst nur EN und DE, FR/IT/ES folgen; `hreflang` nur für vorhandene Sprachen):
+
+| Thema | Englisch | Deutsch |
+|---|---|---|
+| FLAC | `/flac-player-iphone/` | `/de/flac-player-iphone/` |
+| NAS | `/nas-music-player-iphone/` | `/de/nas-musikplayer-iphone/` |
+| Cloud | `/cloud-music-player-iphone/` | `/de/cloud-musikplayer-iphone/` |
+| Playlist-Import | `/import-playlists-iphone/` | `/de/playlists-importieren-iphone/` |
+
+Neue Seiten immer auch in `sitemap.xml` eintragen.
+
 ## Weiterleitungen & Assets
 
 - `datenschutz/` leitet auf `/de/privacy` weiter, damit alte Links (z. B. im Google-Zustimmungsbildschirm) funktionieren. Auf Cloudflare übernimmt das `_redirects`.
@@ -21,3 +32,5 @@ Zusätzlich weiterhin unter https://foobatz.github.io/beek-site/ (GitHub Pages).
 - Inhalte und Datenschutzerklärung müssen in allen fünf Sprachfassungen (EN, DE, FR, IT, ES) synchron gehalten werden; auf Deutsch gilt durchgängig Schweizer Rechtschreibung (`ss`).
 - Layouts und CSS folgen dem **Mobile-First-Ansatz** (`@media (min-width: ...)`).
 - Links und Asset-Pfade (auch in `site.webmanifest`) immer relativ halten und ohne `.html` schreiben (`support`, Startseite `./`, `../style.css`, `../icon.svg`), damit die Seite auch unter `/beek-site/` auf GitHub Pages funktioniert. Nur `canonical`, `hreflang` und Open-Graph-URLs bleiben absolut (`https://beekaudio.com/...`).
+- Strukturierte Daten (JSON-LD) stehen im `<head>` der Startseiten (App) und der Support-Seiten (FAQ). Wer eine FAQ-Antwort ändert, passt den Text dort in derselben Sprache mit an. Preis oder Abo (`offers`) bewusst nicht angeben.
+- Smart App Banner: im `<head>` auskommentiert vorbereitet, beim App-Store-Start in allen Seiten `APP_ID_HIER` ersetzen und den Kommentar entfernen.

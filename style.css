@@ -1098,6 +1098,45 @@ footer {
   }
 }
 
+/* Landing pages (FLAC, NAS, cloud, playlist import) */
+.landing-faq {
+  margin-bottom: 44px;
+}
+
+.landing-faq .faq {
+  margin-top: 0;
+}
+
+.card h3 a {
+  text-decoration-color: var(--border-strong);
+}
+
+.card .card-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  margin-top: 10px;
+}
+
+.card-links a {
+  padding-block: 4px;
+  color: var(--link-accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.card-links a:hover {
+  text-decoration: underline;
+}
+
+.back-home {
+  margin-bottom: 44px;
+}
+
+@media (min-width: 720px) {
+  .grid.grid-even { grid-template-columns: repeat(2, 1fr); }
+}
+
 /* Error page (404.html): "hidden track" */
 .not-found {
   display: flex;

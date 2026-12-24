@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>beek - Music Player for Your Own Music on iPhone</title>
+  <title>beek - Offline &amp; Cloud Music Player for iPhone</title>
   <meta name="description" content="beek is an iPhone music player for your own music collection: from Google Drive, OneDrive, Dropbox, iCloud Drive, your iPhone or a NAS. Streaming or offline, no ads, no tracking.">
   <link rel="canonical" href="https://beekaudio.com/">
   <link rel="alternate" hreflang="en" href="https://beekaudio.com/">
@@ -32,14 +32,14 @@
   <meta property="og:locale:alternate" content="it_CH">
   <meta property="og:locale:alternate" content="es_ES">
   <meta property="og:url" content="https://beekaudio.com/">
-  <meta property="og:title" content="beek - Music Player for Your Own Music on iPhone">
+  <meta property="og:title" content="beek - Offline &amp; Cloud Music Player for iPhone">
   <meta property="og:description" content="Play your own music collection from Google Drive, OneDrive, Dropbox, iCloud Drive, your iPhone or a NAS. Streaming or offline, no ads, no tracking.">
   <meta property="og:image" content="https://beekaudio.com/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="beek - Music player for iPhone">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="beek - Music Player for Your Own Music on iPhone">
+  <meta name="twitter:title" content="beek - Offline &amp; Cloud Music Player for iPhone">
   <meta name="twitter:description" content="Play your own music collection from Google Drive, OneDrive, Dropbox, iCloud Drive, your iPhone or a NAS. Streaming or offline, no ads, no tracking.">
   <meta name="twitter:image" content="https://beekaudio.com/og-image.png">
 
@@ -52,6 +52,22 @@
   </script>
   <link rel="stylesheet" href="style.css">
   <script src="theme.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "beek",
+    "description": "beek is an iPhone music player for your own music collection: from Google Drive, OneDrive, Dropbox, iCloud Drive, your iPhone or a NAS. Streaming or offline, no ads, no tracking.",
+    "url": "https://beekaudio.com/",
+    "image": "https://beekaudio.com/og-image.png",
+    "inLanguage": "en",
+    "operatingSystem": "iOS",
+    "applicationCategory": "MusicApplication"
+  }
+  </script>
+  <!-- Smart App Banner: beim App-Store-Start APP_ID_HIER ersetzen und Kommentar entfernen
+  <meta name="apple-itunes-app" content="app-id=APP_ID_HIER">
+  -->
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -139,14 +155,17 @@
         <article class="card">
           <h3>Your sources</h3>
           <p>Add music folders from Google Drive, OneDrive, Dropbox, iCloud Drive, the Files app or a NAS. Several sources can be used at the same time.</p>
+          <p class="card-links"><a href="cloud-music-player-iphone/">Cloud music player <span aria-hidden="true">→</span></a> <a href="nas-music-player-iphone/">NAS music player <span aria-hidden="true">→</span></a></p>
         </article>
         <article class="card">
           <h3>Stream or offline</h3>
           <p>Play directly from the cloud or download albums and playlists for flights and commutes. MP3, AAC/M4A, ALAC, FLAC, OGG Vorbis, Opus, WAV and AIFF.</p>
+          <p class="card-links"><a href="flac-player-iphone/">FLAC player <span aria-hidden="true">→</span></a></p>
         </article>
         <article class="card">
           <h3>Import playlists &amp; favorites</h3>
           <p>Bring your playlists and favorites with you: from files such as M3U, PLS, XSPF or CSV, from pasted text, or simply from screenshots and screen recordings.</p>
+          <p class="card-links"><a href="import-playlists-iphone/">Playlist import <span aria-hidden="true">→</span></a></p>
         </article>
         <article class="card">
           <h3>Fast search</h3>
@@ -205,6 +224,12 @@
           <a href="imprint">Imprint</a>
         </div>
       </div>
+      <nav class="footer-links footer-features" aria-label="Features">
+        <a href="flac-player-iphone/">FLAC player</a>
+        <a href="nas-music-player-iphone/">NAS music player</a>
+        <a href="cloud-music-player-iphone/">Cloud music player</a>
+        <a href="import-playlists-iphone/">Playlist import</a>
+      </nav>
       <nav class="footer-langs" aria-label="Language">
         <a href="./" class="active" aria-current="page" lang="en" hreflang="en">English</a>
         <a href="de/" lang="de" hreflang="de">Deutsch</a>
