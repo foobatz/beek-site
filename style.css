@@ -850,7 +850,6 @@ a.btn-primary:hover {
   background: var(--bg-subtle);
   border: 1px solid var(--border);
   border-radius: 13px;
-  padding: 16px 18px;
   transition: border-color 0.15s ease;
 }
 
@@ -867,7 +866,10 @@ a.btn-primary:hover {
   justify-content: space-between;
   align-items: center;
   gap: 16px;
-  min-height: 28px;
+  /* Innenabstand am summary, damit die ganze Box klickbar ist */
+  min-height: 60px;
+  padding: 16px 18px;
+  border-radius: 12px;
 }
 
 .faq summary::-webkit-details-marker {
@@ -887,9 +889,17 @@ a.btn-primary:hover {
 }
 
 .faq details p {
-  margin-top: 12px;
+  margin: 0 18px 12px;
   color: var(--text-muted);
   font-size: 0.95rem;
+}
+
+.faq summary + p {
+  margin-top: -4px;
+}
+
+.faq details p:last-child {
+  margin-bottom: 16px;
 }
 
 /* Footer */
@@ -1043,8 +1053,13 @@ footer {
     padding-bottom: 20px;
   }
 
-  .faq details {
+  .faq summary {
     padding: 16px 20px;
+  }
+
+  .faq details p {
+    margin-left: 20px;
+    margin-right: 20px;
   }
 
   .footer-row {
