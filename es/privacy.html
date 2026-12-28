@@ -117,7 +117,7 @@
     </div>
 
     <div class="prose">
-      <p><strong>Última actualización:</strong> 24 de diciembre de 2026</p>
+      <p><strong>Última actualización:</strong> 28 de diciembre de 2026</p>
 
       <h2>En resumen</h2>
       <p>
@@ -152,7 +152,7 @@
         <li><strong>SDK de Google Sign-In:</strong> para iniciar sesión, beek utiliza el componente de software oficial de Google (GoogleSignIn). Según Google, puede recopilar tu nombre, dirección de correo electrónico, número de teléfono, ID de usuario, ID del dispositivo, ubicación aproximada, datos de uso y otros datos. Google utiliza estos datos para el inicio de sesión y, en parte, para sus propios análisis. beek no transmite a este SDK ni tus archivos de música ni la información de las canciones. Se aplica la <a href="https://policies.google.com/privacy?hl=es">política de privacidad de Google</a>.</li>
         <li><strong>Procesamiento solo en el dispositivo:</strong> toda la comunicación se produce directamente entre tu dispositivo iOS y las API oficiales de Google mediante HTTPS. No operamos ningún servidor intermediario ni backend.</li>
         <li><strong>Almacenamiento local y seguridad:</strong> los tokens OAuth de acceso y actualización se almacenan de forma segura en el Llavero (Keychain) de iOS de tu dispositivo. Los archivos de audio descargados y los metadatos en caché se guardan exclusivamente en el almacenamiento local aislado de la app.</li>
-        <li><strong>Sin intercambio con terceros ni entrenamiento de IA:</strong> nunca vendemos, alquilamos ni transferimos datos de usuarios de Google, ni metadatos derivados de archivos de Google Drive, a terceros, anunciantes ni intermediarios de datos. La única excepción es una copia de seguridad que solicites tú mismo: si eliges para ella una ubicación fuera de Google Drive, la copia, incluida la información de las pistas y los nombres de carpetas procedentes de Google Drive, se guarda allí con tu consentimiento (véase la sección 8). No utilizamos datos de usuarios de Google para desarrollar, mejorar ni entrenar modelos generalizados de IA o aprendizaje automático.</li>
+        <li><strong>Sin intercambio con terceros ni entrenamiento de IA:</strong> nunca vendemos, alquilamos ni transferimos datos de usuarios de Google, ni metadatos derivados de archivos de Google Drive, a terceros, anunciantes ni intermediarios de datos. Esto también se aplica a las copias de seguridad: la información procedente de Google Drive solo se guarda en tu propio Google Drive (véase la sección 8). No utilizamos datos de usuarios de Google para desarrollar, mejorar ni entrenar modelos generalizados de IA o aprendizaje automático.</li>
         <li><strong>Conservación y revocación:</strong> cerrar sesión en la app elimina los tokens OAuth almacenados en tu dispositivo; tu índice de biblioteca, playlists y archivos descargados sin conexión permanecen en el dispositivo para que puedas volver a iniciar sesión más tarde. Eliminar una fuente en la app borra sus pistas del índice. Cerrar sesión no revoca automáticamente los permisos en tu cuenta de Google. Para revocar el acceso, visita <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Desinstalar la app elimina su base de datos local y sus archivos, aunque las entradas del Llavero de iOS (como los tokens OAuth) pueden persistir tras eliminarla; recomendamos cerrar sesión o eliminar tus fuentes en la app antes de desinstalarla.</li>
       </ul>
 
@@ -208,7 +208,7 @@
         Si lo solicitas, la app guarda una copia de seguridad en la ubicación que elijas: en local (un NAS o una carpeta en la app Archivos, incluido iCloud Drive) o en tu propio almacenamiento en la nube (Google Drive, Microsoft OneDrive o Dropbox).
         Contiene tus playlists, playlists inteligentes, favoritos, estadísticas de reproducción, información de pistas editada en la app, tu lista de fuentes (nombre, proveedor y, para un NAS, dirección del servidor y nombre de usuario) sin contraseñas ni tokens, elementos excluidos de la reproducción aleatoria, ajustes incluido el ecualizador, emisoras de radio guardadas y grupos marcados como «no es un duplicado».
         La copia de seguridad se almacena exclusivamente en tu propio almacenamiento.
-        Si tu música está en Google Drive, la copia de seguridad y los archivos de playlists opcionales (M3U8) también contienen información procedente de allí: títulos, artistas, ID de archivos y nombres de carpetas y archivos. Si eliges Microsoft OneDrive, Dropbox o una carpeta de la app Archivos como ubicación, la app te pide tu consentimiento antes de guardar allí esta información por primera vez. Se transfiere únicamente para la copia de seguridad, directamente desde tu iPhone a tu propio almacenamiento.
+        Si tu música está en Google Drive, la copia de seguridad y los archivos de playlists opcionales (M3U8) también contienen información procedente de allí: títulos, artistas, ID de archivos y nombres de carpetas y archivos. En ese caso, Google Drive es la única ubicación disponible; la app no guarda esta información en ningún otro almacenamiento en la nube, en un NAS ni en una carpeta de la app Archivos. Se transfiere únicamente para la copia de seguridad, directamente desde tu iPhone a tu propio Google Drive.
       </p>
 
       <h2>9. Radio por Internet (opcional)</h2>
