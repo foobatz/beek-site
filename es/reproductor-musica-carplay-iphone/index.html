@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reproductor de música CarPlay para tus propios archivos - beek</title>
+  <meta name="description" content="Escucha tu propia música en el coche con CarPlay. Inicia álbumes y playlists desde sus carátulas y elige tus pestañas y accesos rápidos. Sin anuncios y sin rastreo.">
+  <link rel="canonical" href="https://beekaudio.com/es/reproductor-musica-carplay-iphone/">
+  <link rel="alternate" hreflang="en" href="https://beekaudio.com/carplay-music-player-iphone/">
+  <link rel="alternate" hreflang="de" href="https://beekaudio.com/de/carplay-musikplayer-iphone/">
+  <link rel="alternate" hreflang="fr" href="https://beekaudio.com/fr/lecteur-musique-carplay-iphone/">
+  <link rel="alternate" hreflang="it" href="https://beekaudio.com/it/lettore-musicale-carplay-iphone/">
+  <link rel="alternate" hreflang="es" href="https://beekaudio.com/es/reproductor-musica-carplay-iphone/">
+  <link rel="alternate" hreflang="x-default" href="https://beekaudio.com/carplay-music-player-iphone/">
+
+  <!-- beek Favicons & PWA -->
+  <link rel="icon" href="../../favicon.ico" sizes="any">
+  <link rel="icon" href="../../icon.svg" type="image/svg+xml">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../../favicon-16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+  <link rel="mask-icon" href="../../safari-pinned-tab.svg" color="#4A2CE6">
+  <link rel="manifest" href="../../site.webmanifest">
+  <meta name="theme-color" content="#4A2CE6">
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:site_name" content="beek">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="de_CH">
+  <meta property="og:locale:alternate" content="fr_CH">
+  <meta property="og:locale:alternate" content="it_CH">
+  <meta property="og:url" content="https://beekaudio.com/es/reproductor-musica-carplay-iphone/">
+  <meta property="og:title" content="Reproductor de música CarPlay para tus propios archivos - beek">
+  <meta property="og:description" content="Escucha tu propia música en el coche con CarPlay. Inicia álbumes y playlists desde sus carátulas y elige tus pestañas y accesos rápidos. Sin anuncios y sin rastreo.">
+  <meta property="og:image" content="https://beekaudio.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="beek - Reproductor de música para iPhone">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Reproductor de música CarPlay para tus propios archivos - beek">
+  <meta name="twitter:description" content="Escucha tu propia música en el coche con CarPlay. Inicia álbumes y playlists desde sus carátulas y elige tus pestañas y accesos rápidos. Sin anuncios y sin rastreo.">
+  <meta name="twitter:image" content="https://beekaudio.com/og-image.png">
+
+  <script>
+    document.documentElement.classList.add("js");
+    try {
+      var t = localStorage.getItem("beek-theme");
+      if (t === "dark" || t === "light") document.documentElement.dataset.theme = t;
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="../../style.css">
+  <script src="../../theme.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Inicio",
+        "item": "https://beekaudio.com/es/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Reproductor CarPlay",
+        "item": "https://beekaudio.com/es/reproductor-musica-carplay-iphone/"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "inLanguage": "es",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿Cómo uso beek con CarPlay?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Conecta tu iPhone a CarPlay y abre beek en la pantalla del coche. Se abre en Acceso rápido, donde un toque inicia tu música."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Funciona sin cobertura?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí, con toda la música que hayas descargado. Todo lo demás necesita conexión a Internet."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué coche necesito?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Un coche o equipo de sonido compatible con CarPlay. Cuánto ves a la vez depende del tamaño de la pantalla."
+        }
+      }
+    ]
+  }
+  </script>
+  <!-- Smart App Banner: beim App-Store-Start APP_ID_HIER ersetzen und Kommentar entfernen
+  <meta name="apple-itunes-app" content="app-id=APP_ID_HIER">
+  -->
+</head>
+<body>
+  <a class="skip-link" href="#main">Ir al contenido</a>
+
+  <header>
+    <div class="container nav">
+      <a class="brand" href="../" aria-label="beek - Inicio">
+        <img class="brand-logo brand-logo-light" src="../../assets/beek-logo-light.svg" alt="beek" width="100" height="32">
+        <img class="brand-logo brand-logo-dark" src="../../assets/beek-logo-dark.svg" alt="" width="100" height="32" aria-hidden="true">
+      </a>
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="../">Resumen</a>
+        <a href="../support">Soporte</a>
+        <a href="../privacy">Privacidad</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" aria-label="Cambiar al modo oscuro" title="Cambiar al modo oscuro" aria-pressed="false" data-label-dark="Cambiar al modo oscuro" data-label-light="Cambiar al modo claro">
+          <svg class="theme-icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="theme-icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2"/>
+            <path d="M12 20v2"/>
+            <path d="m4.93 4.93 1.41 1.41"/>
+            <path d="m17.66 17.66 1.41 1.41"/>
+            <path d="M2 12h2"/>
+            <path d="M20 12h2"/>
+            <path d="m6.34 17.66-1.41 1.41"/>
+            <path d="m19.07 4.93-1.41 1.41"/>
+          </svg>
+        </button>
+        <details class="lang-menu">
+          <summary class="lang-trigger" aria-label="Idioma: Español">
+            <svg class="lang-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M2 12h20"/>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+            </svg>
+            <span>ES</span>
+            <svg class="lang-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 9l6 6 6-6"/>
+            </svg>
+          </summary>
+          <nav class="lang-dropdown" aria-label="Idioma">
+            <a href="../../carplay-music-player-iphone/" lang="en" hreflang="en"><span>English</span><span class="lang-code">EN</span></a>
+            <a href="../../de/carplay-musikplayer-iphone/" lang="de" hreflang="de"><span>Deutsch</span><span class="lang-code">DE</span></a>
+            <a href="../../fr/lecteur-musique-carplay-iphone/" lang="fr" hreflang="fr"><span>Français</span><span class="lang-code">FR</span></a>
+            <a href="../../it/lettore-musicale-carplay-iphone/" lang="it" hreflang="it"><span>Italiano</span><span class="lang-code">IT</span></a>
+            <a href="./" class="active" aria-current="page" lang="es" hreflang="es"><span>Español</span><span class="lang-code">ES</span></a>
+          </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="hero">
+      <span class="hero-eyebrow">Reproductor de música para iPhone</span>
+      <h1>Reproductor de música CarPlay para tu propia colección</h1>
+      <p>Tus álbumes y playlists en la pantalla del coche, a un toque de distancia.</p>
+      <p><strong>beek</strong> lleva tu propia música a CarPlay, en streaming desde la nube o descargada en tu iPhone.</p>
+      <div class="actions">
+        <span class="release-note">Próximamente en el App Store · Requiere iOS&nbsp;27</span>
+        <a class="btn btn-secondary" href="../support">Soporte y FAQ</a>
+      </div>
+    </section>
+
+    <section aria-labelledby="s1-heading">
+      <h2 id="s1-heading" class="section-title">beek en la pantalla de tu coche</h2>
+      <div class="car-screens">
+        <figure>
+          <img class="car-screen only-light" src="../../assets/screens/carplay-quick-access-light.webp" alt="beek en CarPlay, Acceso rápido con seis botones como Todo aleatorio y Añadidos recientemente" width="1520" height="795">
+          <img class="car-screen only-dark" src="../../assets/screens/carplay-quick-access-dark.webp" alt="beek en CarPlay, Acceso rápido con seis botones como Todo aleatorio y Añadidos recientemente" width="1520" height="795">
+          <figcaption><strong>Acceso rápido</strong> Reproduce todo o solo tus favoritos en orden aleatorio, o abre lo que añadiste o escuchaste hace poco.</figcaption>
+        </figure>
+        <figure>
+          <img class="car-screen only-light" src="../../assets/screens/carplay-light.webp" alt="beek en CarPlay, Álbumes con dos filas de carátulas de álbumes" width="1520" height="795">
+          <img class="car-screen only-dark" src="../../assets/screens/carplay-dark.webp" alt="beek en CarPlay, Álbumes con dos filas de carátulas de álbumes" width="1520" height="795">
+          <figcaption><strong>Álbumes</strong> Tus álbumes favoritos y los escuchados recientemente. Toca una carátula y empieza a sonar.</figcaption>
+        </figure>
+        <figure>
+          <img class="car-screen only-light" src="../../assets/screens/carplay-playlists-light.webp" alt="beek en CarPlay, Playlists con playlists fijadas y escuchadas recientemente" width="1520" height="795" loading="lazy">
+          <img class="car-screen only-dark" src="../../assets/screens/carplay-playlists-dark.webp" alt="beek en CarPlay, Playlists con playlists fijadas y escuchadas recientemente" width="1520" height="795" loading="lazy">
+          <figcaption><strong>Playlists</strong> Las playlists fijadas van primero. Más abajo encuentras todas tus playlists por nombre.</figcaption>
+        </figure>
+        <figure>
+          <img class="car-screen" src="../../assets/screens/carplay-player.webp" alt="Reproductor de beek en CarPlay con carátula, barra de progreso y controles de reproducción" width="1520" height="795" loading="lazy">
+          <figcaption><strong>Reproductor</strong> Aleatorio, repetir y favoritos al alcance. La cola muestra todas las canciones siguientes.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section aria-labelledby="s2-heading">
+      <h2 id="s2-heading" class="section-title">Personaliza lo que ves en el coche</h2>
+      <div class="car-custom">
+        <div class="car-custom-text">
+          <h3>Elige tus pestañas</h3>
+          <p>Muestra u oculta Playlists, Álbumes y Radio y arrástralas en el orden que prefieras. Acceso rápido va siempre primero.</p>
+          <h3>Configura tu acceso rápido</h3>
+          <p>Elige entre seis botones: Todo aleatorio, Favoritos aleatorios, Añadidos recientemente, Escuchados recientemente, Más escuchados y Nunca escuchados. Pon arriba los que más usas.</p>
+          <h3>Solo canciones descargadas</h3>
+          <p>Un interruptor limita CarPlay a la música que está en tu iPhone. Sigue sonando sin cobertura.</p>
+          <p>Todo esto lo configuras en tu iPhone, en los Ajustes de beek dentro de CarPlay. Los cambios aparecen enseguida en el coche.</p>
+        </div>
+        <div class="hero-phones">
+          <img class="phone phone-back only-light" src="../../assets/screens/carplay-settings-quick-access-light.webp" alt="" width="600" height="1304" loading="lazy" aria-hidden="true">
+          <img class="phone phone-back only-dark" src="../../assets/screens/carplay-settings-quick-access-dark.webp" alt="" width="600" height="1304" loading="lazy" aria-hidden="true">
+          <img class="phone phone-front only-light" src="../../assets/screens/carplay-settings-light.webp" alt="Ajustes de beek, CarPlay, con las pestañas para mostrar, ocultar y ordenar" width="600" height="1304" loading="lazy">
+          <img class="phone phone-front only-dark" src="../../assets/screens/carplay-settings-dark.webp" alt="Ajustes de beek, CarPlay, con las pestañas para mostrar, ocultar y ordenar" width="600" height="1304" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="landing-faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading" class="section-title">Preguntas frecuentes</h2>
+      <div class="faq">
+        <details>
+          <summary>¿Cómo uso beek con CarPlay?</summary>
+          <p>Conecta tu iPhone a CarPlay y abre beek en la pantalla del coche. Se abre en Acceso rápido, donde un toque inicia tu música.</p>
+        </details>
+        <details>
+          <summary>¿Funciona sin cobertura?</summary>
+          <p>Sí, con toda la música que hayas descargado. Todo lo demás necesita conexión a Internet.</p>
+        </details>
+        <details>
+          <summary>¿Qué coche necesito?</summary>
+          <p>Un coche o equipo de sonido compatible con CarPlay. Cuánto ves a la vez depende del tamaño de la pantalla.</p>
+        </details>
+      </div>
+    </section>
+
+    <section aria-labelledby="more-heading">
+      <h2 id="more-heading" class="section-title">Más formas de usar beek</h2>
+      <div class="grid">
+        <article class="card">
+          <h3><a href="../reproductor-musica-nube-iphone/">Reproductor en la nube</a></h3>
+          <p>Google Drive, OneDrive, iCloud Drive y Dropbox en una sola biblioteca.</p>
+        </article>
+        <article class="card">
+          <h3><a href="../reproductor-flac-iphone/">Reproductor FLAC</a></h3>
+          <p>Música lossless en tu iPhone, sin convertirla.</p>
+        </article>
+        <article class="card">
+          <h3><a href="../importar-playlists-iphone/">Importar playlists</a></h3>
+          <p>Llévate tus playlists desde archivos, texto o capturas de pantalla.</p>
+        </article>
+      </div>
+      <p class="back-home"><a href="../">Volver al inicio</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-row">
+        <span>© 2026 beek · Desarrollado en Suiza</span>
+        <div class="footer-links">
+          <a href="../support">Soporte</a>
+          <a href="../privacy">Privacidad</a>
+          <a href="../terms">Términos</a>
+          <a href="../imprint">Aviso legal</a>
+        </div>
+      </div>
+      <nav class="footer-links footer-features" aria-label="Funciones">
+        <a href="../reproductor-flac-iphone/">Reproductor FLAC</a>
+        <a href="../reproductor-musica-nas-iphone/">Reproductor para NAS</a>
+        <a href="../reproductor-musica-nube-iphone/">Reproductor en la nube</a>
+        <a href="../importar-playlists-iphone/">Importar playlists</a>
+        <a href="./" aria-current="page">Reproductor CarPlay</a>
+      </nav>
+      <nav class="footer-langs" aria-label="Idioma">
+        <a href="../../carplay-music-player-iphone/" lang="en" hreflang="en">English</a>
+        <a href="../../de/carplay-musikplayer-iphone/" lang="de" hreflang="de">Deutsch</a>
+        <a href="../../fr/lecteur-musique-carplay-iphone/" lang="fr" hreflang="fr">Français</a>
+        <a href="../../it/lettore-musicale-carplay-iphone/" lang="it" hreflang="it">Italiano</a>
+        <a href="./" class="active" aria-current="page" lang="es" hreflang="es">Español</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

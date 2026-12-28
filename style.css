@@ -1152,6 +1152,66 @@ footer {
   .grid.grid-even { grid-template-columns: repeat(2, 1fr); }
 }
 
+/* CarPlay page */
+.car-screens {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+  margin-bottom: 48px;
+}
+
+.car-screen {
+  width: 100%;
+  height: auto;
+  vertical-align: top; /* kein display setzen, sonst greift .only-dark nicht */
+}
+
+.car-screens figcaption {
+  margin-top: 12px;
+  font-size: 0.94rem;
+  color: var(--text-muted);
+}
+
+.car-screens figcaption strong {
+  display: block;
+  color: var(--text);
+}
+
+@media (min-width: 720px) {
+  .car-screens {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px 24px;
+  }
+}
+
+.car-custom {
+  margin-bottom: 48px;
+}
+
+.car-custom-text h3 {
+  margin: 0 0 4px;
+  font-size: 1.04rem;
+  font-weight: 650;
+}
+
+.car-custom-text p {
+  margin: 0 0 20px;
+  color: var(--text-muted);
+}
+
+@media (min-width: 720px) {
+  .car-custom {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    gap: 48px;
+    align-items: center;
+  }
+
+  .car-custom .hero-phones {
+    margin-top: 0;
+  }
+}
+
 /* Error page (404.html): "hidden track" */
 .not-found {
   display: flex;
